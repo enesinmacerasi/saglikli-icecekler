@@ -20,4 +20,5 @@ get 1311 plop.mp3          # Water splash (malzeme düşme)
 get 3000 fokur.mp3         # Liquid bubble (kısık ateşte fokurdama)
 curl -sL -m 60 -A "Mozilla/5.0" -o muzik_kis.mp3 "https://assets.mixkit.co/music/503/503.mp3"   # Christmas Jazz (Mixkit Stock Music Free License)
 python3 /home/claude/carousel/make_shake.py "$D"
+python3 "$D"/sayfa_uret.py "$D"/sayfa.wav   # geçiş sesi (sentez)
 echo "sesler hazır"

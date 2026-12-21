@@ -14,3 +14,4 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Örnek Reels 1: reel1.py (sessiz; ElevenLabs anahtarı bu oturumda yoktu).
 - (2026-12-21) STİL: Konuşan Kokteyller'in aynısı OLMAYACAK. Seçilen stil "Neon antrenman defteri": neon zemin + kayan defter ızgarası, Anton yazı,
   kalın koyu yeşil çizgili çizimler, sağ üstte kronometre, adım rozeti (daire içinde numara), altta 3 parçalı adım çubuğu. İskelet: si_base.py (reel_base KULLANILMAZ).
+- (2026-12-21) Kronometre ve alttaki 3 parçalı adım çubuğu YOK. Geçiş sesi 'vuus' değil, sentez defter sayfası çevirme (sesler/sayfa_uret.py).

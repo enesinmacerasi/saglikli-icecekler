@@ -1,6 +1,6 @@
 """Sağlıklı İçecekler Reels iskeleti — NEON ANTRENMAN DEFTERİ stili (Enes, 21 Aralık).
 Konuşan Kokteyller'den farklı: neon zemin + kayan defter ızgarası, Anton yazı, kalın koyu yeşil çizgili çizimler,
-sağ üstte kronometre, altta adım çubuğu, numara rozeti. Ses/render reelfx'ten (Audio, render, encode)."""
+numara rozeti (kronometre ve adım çubuğu 21 Aralık'ta çıkarıldı). Ses/render reelfx'ten (Audio, render, encode)."""
 import math, random, sys, os
 from PIL import Image, ImageDraw, ImageFont
 from reelfx import Audio, render, encode, stillness, ease, back, scene_of, RW, RH, FPS
@@ -169,7 +169,7 @@ def go(frame, SC, FR, OUT, ONLY, cues, music='muzik'):
     TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
     if not render(frame, N, FR, OUT, None, ONLY): return
     au = Audio(TOTAL)
-    for a, _ in SC[1:]: au.put('vuus', a, .4, .45)
+    for a, _ in SC[1:]: au.put('sayfa', a, .4, .55)
     for n, s, dl, du, g in cues: au.put(n, SC[s][0] + dl, du, g)
     au.finish(f'{FR}/audio.wav', music); encode(FR, f'{FR}/audio.wav', OUT)
     print('ok', OUT, N, 'kare', round(TOTAL, 1), 's; durağan:', stillness(FR))

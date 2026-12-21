@@ -11,7 +11,7 @@ SC = [(0, 4.5), (4.5, 9.5), (9.5, 13.5), (13.5, 18), (18, 24), (24, 28)]
 
 
 def frame(fi):
-    t = fi / FPS; sc, lt = scene_of(SC, t); img = bg(t); d = ImageDraw.Draw(img); bob = 8 * math.sin(t * 3.2); watch(img, t)
+    t = fi / FPS; sc, lt = scene_of(SC, t); img = bg(t); d = ImageDraw.Draw(img); bob = 8 * math.sin(t * 3.2)
     if sc == 0:
         slide(img, 190, '1 SAATTEN UZUN', 120, DG, lt, 0, -1); slide(img, 330, 'TERLİYORSAN', 120, DG, lt, .15, 1)
         sh = 12 * math.sin(t * 40) if .9 < lt < 1.2 else 0
@@ -22,7 +22,6 @@ def frame(fi):
             u = (t * .9 + i * .25) % 1; x = PX - 290 + i * 190 + (60 if i > 1 else 0)
             d.ellipse((x - 14, 900 + 260 * u - 20, x + 14, 900 + 260 * u + 20), fill=(190, 226, 244), outline=DG, width=5)
         return punch(img, lt)
-    if sc in (1, 2, 3): progress(img, sc, ease(lt / (SC[sc][1] - SC[sc][0] - .3)))
     if sc == 1:
         badge(img, 1, 'BİR BARDAK', 'PORTAKAL SUYU', lt); board(d, PX, 1700)
         if lt < .9:
