@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+<defs><clipPath id="ic"><path d="M400 400 H680 V820 Q680 880 620 880 H460 Q400 880 400 820 Z"/></clipPath></defs>
+<rect width="1080" height="1080" fill="#C8F560"/>
+<circle cx="540" cy="540" r="505" fill="#16301F"/>
+<g transform="translate(540 395) scale(0.86) translate(-540 -575)">
+<g transform="translate(735 420) rotate(18)"><circle r="132" fill="#0B1A10"/><circle r="118" fill="#FFE45C"/><circle r="100" fill="#FFF6C2"/>
+<g fill="#FFE45C" stroke="#FFF6C2" stroke-width="10"><path d="M0 0 L0 -88 A88 88 0 0 1 76 -44 Z"/><path d="M0 0 L76 -44 A88 88 0 0 1 76 44 Z"/><path d="M0 0 L76 44 A88 88 0 0 1 0 88 Z"/><path d="M0 0 L0 88 A88 88 0 0 1 -76 44 Z"/><path d="M0 0 L-76 44 A88 88 0 0 1 -76 -44 Z"/><path d="M0 0 L-76 -44 A88 88 0 0 1 0 -88 Z"/></g><circle r="12" fill="#FFF6C2"/></g>
+<g stroke="#0B1A10" stroke-width="14" stroke-linejoin="round"><path d="M330 760 C250 720 230 640 270 580 C340 610 370 690 330 760 Z" fill="#A8F03C"/><path d="M345 770 C300 830 220 840 170 800 C210 750 290 740 345 770 Z" fill="#6CC72B"/></g>
+<path d="M325 745 C300 690 290 640 275 600" stroke="#0B1A10" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g transform="translate(540 600) rotate(-7) translate(-540 -600)">
+<path d="M412 412 H692 V832 Q692 892 632 892 H472 Q412 892 412 832 Z" fill="#000" opacity="0.22"/>
+<rect x="430" y="300" width="220" height="70" rx="18" fill="#F7D51D" stroke="#0B1A10" stroke-width="14"/>
+<rect x="490" y="250" width="100" height="56" rx="14" fill="#F7D51D" stroke="#0B1A10" stroke-width="14"/>
+<rect x="415" y="365" width="250" height="40" rx="10" fill="#D9B60C" stroke="#0B1A10" stroke-width="14"/>
+<path d="M400 400 H680 V820 Q680 880 620 880 H460 Q400 880 400 820 Z" fill="#FFFFFF"/>
+<g clip-path="url(#ic)"><path d="M380 520 Q450 495 540 520 T700 515 V900 H380 Z" fill="#FFE45C"/><path d="M380 670 Q460 645 540 672 T700 665 V900 H380 Z" fill="#A8F03C"/>
+<circle cx="470" cy="600" r="11" fill="#fff" opacity="0.6"/><circle cx="610" cy="760" r="14" fill="#fff" opacity="0.5"/><circle cx="575" cy="580" r="7" fill="#fff" opacity="0.6"/><circle cx="500" cy="800" r="8" fill="#fff" opacity="0.5"/>
+<rect x="425" y="430" width="26" height="380" rx="13" fill="#fff" opacity="0.5"/></g>
+<path d="M400 400 H680 V820 Q680 880 620 880 H460 Q400 880 400 820 Z" fill="none" stroke="#0B1A10" stroke-width="16" stroke-linejoin="round"/>
+<g stroke="#0B1A10" stroke-width="9" stroke-linecap="round"><line x1="640" y1="470" x2="666" y2="470"/><line x1="650" y1="560" x2="666" y2="560"/><line x1="640" y1="650" x2="666" y2="650"/><line x1="650" y1="740" x2="666" y2="740"/></g></g>
+<g fill="#FFFFFF" stroke="#0B1A10" stroke-width="9"><path d="M800 690 C800 690 772 726 772 744 A28 28 0 0 0 828 744 C828 726 800 690 800 690 Z"/><path d="M760 800 C760 800 742 823 742 835 A18 18 0 0 0 778 835 C778 823 760 800 760 800 Z"/></g>
+</g>
+<g font-family="Anton" text-anchor="middle" fill="#C8F560" letter-spacing="4">
+<text x="540" y="830" font-size="112">SAĞLIKLI</text>
+<text x="540" y="958" font-size="112">İÇECEKLER</text></g>
+</svg>

@@ -1,7 +1,10 @@
 """Reels ortak iskeleti (19 Aralık, Reels 46'dan itibaren): sahne listesi, başlıklar, panel, ses yatağı, render. Örnek: reel46.py."""
 import os, json, sys
 from reelfx import *
-from reel_cta import cta_kitaplar, cta_yilbasi, book_badges
+try:
+    from reel_cta import cta_kitaplar, cta_yilbasi, book_badges  # Konuşan Kokteyller kapanışları (yeni sayfada yok)
+except Exception:
+    pass
 from reel_bar import xmark, check
 PX = RW / 2
 

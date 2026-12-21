@@ -8,3 +8,7 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Paylaşım saati: 18:00 (+03:00).
 - Ayrı depo: enesinmacerasi/saglikli-icecekler. Kayıt dosyası: kayit.json.
 - Ses: eleven_v3, tr, Recep (QAABwpMjK3YR9pYW5FDO). Anahtar asla dosyaya/commit'e yazılmaz.
+- Profil resmi: marka/profil.png (8 numara: neon yeşil zemin #C8F560, koyu yeşil #16301F yazı/kapak). Reels zemini koyu yeşil (22,48,31), vurgu neon (200,245,96).
+- Tarif kaynak havuzu: AIS tarifleri (ais.gov.au/nutrition/recipes), Sports Dietitians Australia tarif ve fact sheet'leri, NSWIS smoothie rehberi,
+  Coaching Association of Canada tarifleri (coach.ca), Alberta Health Services Hydration for Activity, ACSM/ISSN pozisyon bildirgeleri (doğrulama için).
+- Örnek Reels 1: reel1.py (sessiz; ElevenLabs anahtarı bu oturumda yoktu).
