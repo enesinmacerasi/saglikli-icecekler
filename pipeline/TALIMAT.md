@@ -15,3 +15,6 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - (2026-12-21) STİL: Konuşan Kokteyller'in aynısı OLMAYACAK. Seçilen stil "Neon antrenman defteri": neon zemin + kayan defter ızgarası, Anton yazı,
   kalın koyu yeşil çizgili çizimler, sağ üstte kronometre, adım rozeti (daire içinde numara), altta 3 parçalı adım çubuğu. İskelet: si_base.py (reel_base KULLANILMAZ).
 - (2026-12-21) Kronometre ve alttaki 3 parçalı adım çubuğu YOK. Geçiş sesi 'vuus' değil, sentez defter sayfası çevirme (sesler/sayfa_uret.py).
+- (2026-12-21, Enes: "bunları hep açıkla") Her konuda iki tarafı da anlat: işe yaradığı yan + sınırı (kime/ne zaman yetmez, fazlası, kimin doktora sorması gerekir).
+  Videoda "neden" sahnesinde en az bir sınır cümlesi, açıklamada da kısa hâli. Enes'e konu önerirken de bu "iyi yanı / sınırı" özetini kaynaklarıyla ver.
+- (2026-12-21) Günde 2 Reels (ikinci saat Enes'ten onay bekliyor; öneri 08:00 + 18:00).
