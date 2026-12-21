@@ -12,3 +12,5 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Tarif kaynak havuzu: AIS tarifleri (ais.gov.au/nutrition/recipes), Sports Dietitians Australia tarif ve fact sheet'leri, NSWIS smoothie rehberi,
   Coaching Association of Canada tarifleri (coach.ca), Alberta Health Services Hydration for Activity, ACSM/ISSN pozisyon bildirgeleri (doğrulama için).
 - Örnek Reels 1: reel1.py (sessiz; ElevenLabs anahtarı bu oturumda yoktu).
+- (2026-12-21) STİL: Konuşan Kokteyller'in aynısı OLMAYACAK. Seçilen stil "Neon antrenman defteri": neon zemin + kayan defter ızgarası, Anton yazı,
+  kalın koyu yeşil çizgili çizimler, sağ üstte kronometre, adım rozeti (daire içinde numara), altta 3 parçalı adım çubuğu. İskelet: si_base.py (reel_base KULLANILMAZ).
