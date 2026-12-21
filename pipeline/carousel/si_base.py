@@ -88,12 +88,13 @@ def punch(img, lt, dur=.2, amt=.05):
 
 
 # ---------- çizimler (kalın koyu yeşil çizgi) ----------
-def glass(d, cx, by, w, h, lvl, col, t=0, ice=0, lw=14):
+def glass(d, cx, by, w, h, lvl, col, t=0, ice=0, lw=14, empty=WH, foam=None):
     tp = by - h; x0, x1 = cx - w / 2, cx + w / 2; b0, b1 = cx - w / 2 + 30, cx + w / 2 - 30
-    d.polygon([(x0, tp), (b0, by), (b1, by), (x1, tp)], fill=WH)
+    d.polygon([(x0, tp), (b0, by), (b1, by), (x1, tp)], fill=empty)
     if lvl > .01:
         ly = by - (h - 30) * lvl; k = (ly - tp) / h; wv = 4 * math.sin(t * 7)
         d.polygon([(x0 + (b0 - x0) * k + 8, ly + wv), (b0 + 6, by - 6), (b1 - 6, by - 6), (x1 - (x1 - b1) * k - 8, ly - wv)], fill=col)
+        if foam: d.polygon([(x0 + (b0 - x0) * k + 8, ly + wv), (x1 - (x1 - b1) * k - 8, ly - wv), (x1 - (x1 - b1) * k - 10, ly - wv + 34), (x0 + (b0 - x0) * k + 10, ly + wv + 34)], fill=foam)
         for i in range(ice):
             ix, iy = cx - 70 + i * 70, ly + 70 + (i % 2) * 60 + 5 * math.sin(t * 5 + i)
             d.rounded_rectangle((ix - 38, iy - 38, ix + 38, iy + 38), 12, fill=(225, 240, 248), outline=DG, width=8)
@@ -173,3 +174,19 @@ def go(frame, SC, FR, OUT, ONLY, cues, music='muzik'):
     for n, s, dl, du, g in cues: au.put(n, SC[s][0] + dl, du, g)
     au.finish(f'{FR}/audio.wav', music); encode(FR, f'{FR}/audio.wav', OUT)
     print('ok', OUT, N, 'kare', round(TOTAL, 1), 's; durağan:', stillness(FR))
+
+
+def bowl(img, cx, cy, ang, fill=(255, 253, 245)):
+    """yoğurt kasesi (eğilince ağzından koyu beyaz akar)"""
+    L = Image.new('RGBA', (360, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.chord((10, -150, 350, 210), 0, 180, fill=(120, 190, 220), outline=DG, width=14)
+    d.ellipse((24, 10, 336, 60), fill=fill, outline=DG, width=10)
+    L = L.rotate(ang, expand=True, resample=Image.BICUBIC); img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
+
+
+def whisk(img, cx, cy, ang):
+    L = Image.new('RGBA', (160, 640), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((64, 0, 96, 260), 16, fill=DG)
+    for w in (70, 50, 28):
+        d.ellipse((80 - w, 250, 80 + w, 630), outline=(220, 228, 232), width=9); d.ellipse((80 - w, 250, 80 + w, 630), outline=DG, width=3)
+    L = L.rotate(ang, expand=True, resample=Image.BICUBIC); img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
