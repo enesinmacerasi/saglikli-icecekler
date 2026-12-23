@@ -23,3 +23,4 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - (2026-12-24) Paylaşım saatleri kesin: 08:00 (spordan ÖNCE içeceği) ve 18:00 (spordan SONRA içeceği). Format: "Spordan önce/sonra bunu iç, şu olur" + günlük dille miktar.
 - (2026-12-24) Zerdeçal gibi kanıtı sadece yüksek doz takviyede olan şeyler "içersen şu olur" diye anlatılmaz.
 - (2026-12-24) Antrenman SONRASI içeceklerde protein yeterli olmalı (hedef ~20-40 g, ISSN). Süt tek başına yetmiyorsa 'varsa bir ölçek protein tozu' eklenir.
+- (2026-12-24) Uyarı/sınır cümlesinde vurgu için virgül değil nokta: 'Bu uzun antrenman için. Kısa yürüyüşten sonra gerek yok.'
