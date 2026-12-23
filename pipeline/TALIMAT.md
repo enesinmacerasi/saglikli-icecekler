@@ -18,3 +18,7 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - (2026-12-21, Enes: "bunları hep açıkla") Her konuda iki tarafı da anlat: işe yaradığı yan + sınırı (kime/ne zaman yetmez, fazlası, kimin doktora sorması gerekir).
   Videoda "neden" sahnesinde en az bir sınır cümlesi, açıklamada da kısa hâli. Enes'e konu önerirken de bu "iyi yanı / sınırı" özetini kaynaklarıyla ver.
 - (2026-12-21) Günde 2 Reels (ikinci saat Enes'ten onay bekliyor; öneri 08:00 + 18:00).
+- (2026-12-24) Geçiş sesi: Enes'in kendi kütüphanesinden swoosh_hizli.wav (D:\ignoramus\sfx\kutuphane\whoosh\). Depoya konmaz;
+  her oturumda bilgisayardan alınıp sesler/swoosh.wav olarak kopyalanır. Sayfa çevirme sesi artık kullanılmıyor.
+- (2026-12-24) Paylaşım saatleri kesin: 08:00 (spordan ÖNCE içeceği) ve 18:00 (spordan SONRA içeceği). Format: "Spordan önce/sonra bunu iç, şu olur" + günlük dille miktar.
+- (2026-12-24) Zerdeçal gibi kanıtı sadece yüksek doz takviyede olan şeyler "içersen şu olur" diye anlatılmaz.

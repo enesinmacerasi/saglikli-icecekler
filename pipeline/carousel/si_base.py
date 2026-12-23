@@ -170,7 +170,7 @@ def go(frame, SC, FR, OUT, ONLY, cues, music='muzik'):
     TOTAL = SC[-1][1]; N = int(TOTAL * FPS)
     if not render(frame, N, FR, OUT, None, ONLY): return
     au = Audio(TOTAL)
-    for a, _ in SC[1:]: au.put('sayfa', a, .4, .55)
+    for a, _ in SC[1:]: au.put('swoosh', a - .12, .5, .6)
     for n, s, dl, du, g in cues: au.put(n, SC[s][0] + dl, du, g)
     au.finish(f'{FR}/audio.wav', music); encode(FR, f'{FR}/audio.wav', OUT)
     print('ok', OUT, N, 'kare', round(TOTAL, 1), 's; durağan:', stillness(FR))
