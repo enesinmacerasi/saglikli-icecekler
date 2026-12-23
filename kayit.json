@@ -33,19 +33,20 @@
    "dosya": "satis/reel-4-kakaolu-sut.mp4",
    "betik": "pipeline/carousel/reel_tarif.py kakao",
    "slot": "2026-12-24T18:00:00+03:00",
-   "puf": "iki bardak süt + muz + kakao (+bal): ~56 g karb, ~16 g protein (Python)",
+   "puf": "iki bardak süt + muz + kakao + bir ölçek protein tozu: ~51 g karb, ~40 g protein (Python; ölçek ~24 g protein varsayımı)",
    "sinir": "uzun/ağır antrenman için, kısa yürüyüşte gerek yok",
    "kaynaklar": [
     "Sports Dietitians Australia Recovery Nutrition",
-    "Amiri ve ark. 2019 Eur J Clin Nutr meta-analiz"
+    "Amiri ve ark. 2019 Eur J Clin Nutr meta-analiz",
+    "ISSN 2017 protein position stand (antrenman sonrası 20-40 g)"
    ],
    "ses": {
-    "kredi": 141,
+    "kredi": 283,
     "atempo": null
    },
-   "caption": "Antrenmandan sonra ne içeceğini düşünme, kakaolu süt iç.\nBlender'a iki bardak süt, bir muz, biraz kakao koy; tatlı istersen biraz bal ekle, çek. Sütteki protein kas için, muz ve bal enerjiyi geri doldurur, süt de kaybettiğin sıvıyı yerine koyar. Ama bu uzun ya da ağır antrenman için; kısa bir yürüyüşten sonra gerek yok.\nKaydet, antrenmandan sonra iç. Sen antrenmandan sonra ilk ne içiyorsun? Kakaolu süt seven arkadaşına gönder.\n#saglikliicecekler #antrenmansonrasi #kakaolusut #sporcubeslenmesi #toparlanma",
+   "caption": "Antrenmandan sonra ne içeceğini düşünme, kakaolu süt iç.\nBlender'a iki bardak süt, bir muz, biraz kakao ve varsa bir ölçek protein tozu koy, çek. Süt ve protein tozu kas için, muz enerjiyi geri doldurur, süt de kaybettiğin sıvıyı yerine koyar. Ama bu uzun ya da ağır antrenman için; kısa bir yürüyüşten sonra gerek yok.\nKaydet, antrenmandan sonra iç. Sen antrenmandan sonra ilk ne içiyorsun? Kakaolu süt seven arkadaşına gönder.\n#saglikliicecekler #antrenmansonrasi #kakaolusut #sporcubeslenmesi #toparlanma",
    "buffer_id": "6b2c4882ee91708c6ed76357",
-   "geri_bildirim": null
+   "geri_bildirim": "Enes 24 Ara: sütteki protein yeterli değil, varsa bir ölçek protein tozu eklensin (eklendi, ses yeniden üretildi)"
   }
  ]
 }

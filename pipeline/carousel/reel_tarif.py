@@ -14,8 +14,8 @@ T = {
       neden=['Kahvedeki kafein antrenmanı', 'daha kolay hissettirir,', 'muz da enerji verir.'],
       sinir=['Ama fazlası fayda etmez,', 'akşam içersen uykunu kaçırabilir.'], cta='ANTRENMANDAN ÖNCE DENE.'),
  'kakao': dict(h1='ANTRENMANDAN SONRA', h2='KAKAOLU SÜT İÇ!', mix=(150, 96, 62), s1=("BLENDER'A", 'İKİ BARDAK SÜT'),
-      s2=('BİR MUZ VE', 'BİRAZ KAKAO EKLE'), s3=('TATLI İSTERSEN BAL,', 'ÇEK'),
-      neden=['Sütteki protein kas için,', 'muz ve bal enerjiyi doldurur,', 'süt kaybettiğin sıvıyı verir.'],
+      s2=('BİR MUZ VE', 'BİRAZ KAKAO EKLE'), s3=('VARSA BİR ÖLÇEK', 'PROTEİN TOZU, ÇEK'),
+      neden=['Süt ve protein tozu kas için,', 'muz enerjiyi geri doldurur,', 'süt kaybettiğin sıvıyı verir.'],
       sinir=['Ama bu uzun, ağır antrenman için.', 'Kısa yürüyüşten sonra gerek yok.'], cta='ANTRENMANDAN SONRA İÇ.'),
 }[V]
 MIX = T['mix']
@@ -62,7 +62,7 @@ def frame(fi):
                     d.rounded_rectangle((x - 40, y - 40, x + 40, y + 40), 12, fill=(225, 240, 248), outline=DG, width=8)
         else:
             blender(img, PX, 1800, .5, lerp(MILK, MIX, .6), t, spin=spin, items=[] if spin else [(BAN.rotate(30, expand=True), 0, 110)])
-            if not spin: tilt_pour(img, jar((235, 160, 40), 'BAL', DG), (PX + 40, 820), lt, .1, h - .05, (235, 160, 40), ang=130, to=(PX + 10, 1250))
+            if not spin: tilt_pour(img, jar((40, 40, 40), 'PROTEİN', NE), (PX + 40, 820), lt, .1, h - .05, (238, 226, 205), ang=130, to=(PX + 10, 1250))
     elif sc == 4:
         slide(img, 170, 'NEDEN?', 170, DG, lt, 0, -1); glass(d, PX, 1000 + bob, 280, 420, .86, MIX, t, foam=lerp(MIX, WH, .5))
         if lt > .3:
