@@ -1,6 +1,51 @@
 {
-    "sayfa": "Sa\u011fl\u0131kl\u0131 \u0130\u00e7ecekler",
-    "instagram": null,
-    "buffer_kanal": null,
-    "reels": []
+ "sayfa": "Sağlıklı İçecekler",
+ "instagram": "sagliklicecekler",
+ "buffer_kanal": null,
+ "reels": [
+  {
+   "n": 3,
+   "icecek": "kahveli muzlu shake",
+   "zaman": "önce",
+   "kanca": "Antrenmandan bir saat önce bunu iç, daha az yorul.",
+   "dosya": "satis/reel-3-kahveli-muzlu-shake.mp4",
+   "betik": "pipeline/carousel/reel_tarif.py shake",
+   "slot": "2026-12-24T08:00:00+03:00",
+   "puf": "kafein ~1 saat önce; ~90 mg (bir fincan filtre); 37 g karb, 8 g protein (Python)",
+   "sinir": "fazlası fayda etmez, akşam uykuyu bozar",
+   "kaynaklar": [
+    "AIS Caffeine fact sheet + infographic",
+    "ISSN 2021 caffeine position stand"
+   ],
+   "ses": {
+    "kredi": 123,
+    "atempo": null
+   },
+   "caption": "Antrenmandan bir saat önce bunu iç, daha az yorul.\nBlender'a bir muz, bir bardak süt, bir fincan soğuk kahve ve birkaç buz koy, çek. Kahvedeki kafein antrenmanı daha kolay hissettirir, muz da enerji verir. Fazlası fayda etmez; akşam antrenmanından önce içersen uykunu kaçırabilir. Kalp ritmi sorunun varsa ya da hamileysen doktoruna danış.\nKaydet, antrenmandan önce dene. Sen antrenmandan önce ne içiyorsun? Kahve seven arkadaşına gönder.\n#saglikliicecekler #antrenmanoncesi #kahve #sporcubeslenmesi #fitness",
+   "buffer_id": null,
+   "geri_bildirim": null
+  },
+  {
+   "n": 4,
+   "icecek": "kakaolu muzlu süt",
+   "zaman": "sonra",
+   "kanca": "Antrenmandan sonra ne içeceğini düşünme, kakaolu süt iç.",
+   "dosya": "satis/reel-4-kakaolu-sut.mp4",
+   "betik": "pipeline/carousel/reel_tarif.py kakao",
+   "slot": "2026-12-24T18:00:00+03:00",
+   "puf": "iki bardak süt + muz + kakao (+bal): ~56 g karb, ~16 g protein (Python)",
+   "sinir": "uzun/ağır antrenman için, kısa yürüyüşte gerek yok",
+   "kaynaklar": [
+    "Sports Dietitians Australia Recovery Nutrition",
+    "Amiri ve ark. 2019 Eur J Clin Nutr meta-analiz"
+   ],
+   "ses": {
+    "kredi": 141,
+    "atempo": null
+   },
+   "caption": "Antrenmandan sonra ne içeceğini düşünme, kakaolu süt iç.\nBlender'a iki bardak süt, bir muz, biraz kakao koy; tatlı istersen biraz bal ekle, çek. Sütteki protein kas için, muz ve bal enerjiyi geri doldurur, süt de kaybettiğin sıvıyı yerine koyar. Ama bu uzun ya da ağır antrenman için; kısa bir yürüyüşten sonra gerek yok.\nKaydet, antrenmandan sonra iç. Sen antrenmandan sonra ilk ne içiyorsun? Kakaolu süt seven arkadaşına gönder.\n#saglikliicecekler #antrenmansonrasi #kakaolusut #sporcubeslenmesi #toparlanma",
+   "buffer_id": null,
+   "geri_bildirim": null
+  }
+ ]
 }

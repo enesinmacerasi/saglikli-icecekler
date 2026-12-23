@@ -49,9 +49,9 @@ def fitA(t, s, maxw=980):
     return A(s)
 
 
-def slide(img, y, t, s, col, lt, delay=0, side=1, box=None, x=None):
+def slide(img, y, t, s, col, lt, delay=0, side=1, box=None, x=None, maxw=None):
     if lt < delay: return
-    L = tl(t, fitA(t, s, 900 if box else 980), col, box); k = back((lt - delay) / .35)
+    L = tl(t, fitA(t, s, maxw or (900 if box else 980)), col, box); k = back((lt - delay) / .35)
     xx = (PX - L.width / 2) if x is None else x
     img.alpha_composite(L, (int(xx + side * (1 - k) * 1000), int(y + 3 * math.sin((lt - delay) * 5))))
 
@@ -69,7 +69,7 @@ def badge(img, n, l1, l2, lt):
     k = back(lt / .3); r = int(100 * max(.05, k)); d = ImageDraw.Draw(img)
     d.ellipse((170 - r, 300 - r, 170 + r, 300 + r), fill=DG)
     if r > 30: d.text((170, 300), str(n), font=A(int(150 * min(1, k))), fill=NE, anchor='mm')
-    slide(img, 205, l1, 88, DG, lt, .1, 1, x=300); slide(img, 290, l2, 116, DG, lt, .22, 1, x=300)
+    slide(img, 205, l1, 88, DG, lt, .1, 1, x=300, maxw=740); slide(img, 290, l2, 116, DG, lt, .22, 1, x=300, maxw=740)
 
 
 def lines(img, y0, ls, lt, delay=0, step=.5, size=58, gap=84, col=NE):
@@ -190,3 +190,64 @@ def whisk(img, cx, cy, ang):
     for w in (70, 50, 28):
         d.ellipse((80 - w, 250, 80 + w, 630), outline=(220, 228, 232), width=9); d.ellipse((80 - w, 250, 80 + w, 630), outline=DG, width=3)
     L = L.rotate(ang, expand=True, resample=Image.BICUBIC); img.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
+
+
+# ---------- blender tarifleri için çizimler (24 Aralık) ----------
+def blender(img, cx, by, lvl, col, t=0, spin=0, items=()):
+    """cam hazne + kapak + gövde. lvl 0-1 sıvı seviyesi; spin>0 ise girdap; items: haznede duran nesneler [(Layer, dx, dy)]"""
+    d = ImageDraw.Draw(img); w, h = 380, 520; top = by - 150 - h; x0, x1 = cx - w / 2, cx + w / 2; b0, b1 = cx - w / 2 + 50, cx + w / 2 - 50
+    d.polygon([(x0, top), (b0, top + h), (b1, top + h), (x1, top)], fill=(232, 242, 246))
+    if lvl > .01:
+        ly = top + h - (h - 30) * lvl; k = (ly - top) / h; wv = (14 if spin else 4) * math.sin(t * (30 if spin else 7))
+        d.polygon([(x0 + (b0 - x0) * k + 8, ly + wv), (b0 + 6, top + h - 6), (b1 - 6, top + h - 6), (x1 - (x1 - b1) * k - 8, ly - wv)], fill=col)
+        if spin:
+            for i in range(3):
+                a = t * 25 + i * 2.1; r = 60 + 30 * i
+                d.arc((cx - r, ly + 60 + i * 40, cx + r, ly + 140 + i * 50), math.degrees(a) % 360, math.degrees(a) % 360 + 120, fill=WH, width=8)
+    for L, dx, dy in items: paste_c(img, L, cx + dx, top + h - dy)
+    d.rectangle((x0 + 40, top + 40, x0 + 60, top + h - 60), fill=WH)
+    d.line([(x0, top), (b0, top + h), (b1, top + h), (x1, top), (x0, top)], fill=DG, width=14, joint='curve')
+    d.line([(x1 - 10, top + 80), (x1 + 50, top + 120), (x1 + 50, top + 330), (b1 + 20, top + 380)], fill=DG, width=14)
+    d.rounded_rectangle((x0 - 10, top - 40, x1 + 10, top + 6), 16, fill=DG)
+    j = 6 * math.sin(t * 60) if spin else 0
+    d.rounded_rectangle((b0 - 40 + j, top + h, b1 + 40 + j, by), 26, fill=(70, 70, 70), outline=DG, width=12)
+    d.ellipse((cx - 34 + j, by - 110, cx + 34 + j, by - 42), fill=NE if spin else (200, 200, 200), outline=DG, width=8)
+
+
+def banana(s=1.0, ang=0):
+    L = Image.new('RGBA', (360, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    pts = [(20, 60), (90, 150), (200, 180), (320, 130), (340, 100), (300, 120), (200, 140), (100, 110), (40, 40)]
+    d.polygon(pts, fill=(250, 214, 60)); d.line(pts + [pts[0]], fill=DG, width=12, joint='curve')
+    d.line([(20, 60), (8, 40)], fill=DG, width=16); d.ellipse((330, 96, 348, 114), fill=DG)
+    L = L.resize((int(360 * s), int(220 * s))); return L.rotate(ang, expand=True, resample=Image.BICUBIC)
+
+
+def cup(fill=(90, 56, 34)):
+    L = Image.new('RGBA', (260, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.arc((170, 50, 250, 150), 270, 90, fill=DG, width=14)
+    d.chord((20, -120, 200, 200), 0, 180, fill=WH, outline=DG, width=12); d.ellipse((30, 20, 190, 60), fill=fill, outline=DG, width=8); return L
+
+
+def carton(col=(70, 130, 200)):
+    L = Image.new('RGBA', (220, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.polygon([(20, 110), (110, 20), (200, 110)], fill=WH, outline=DG); d.rectangle((20, 110, 200, 410), fill=WH, outline=DG, width=12)
+    d.line([(20, 110), (110, 20), (200, 110)], fill=DG, width=12); d.rectangle((20, 220, 200, 320), fill=col)
+    d.text((110, 270), 'SÜT', font=A(70), fill=WH, anchor='mm'); return L
+
+
+def jar(fill, label=None, lc=WH):
+    L = Image.new('RGBA', (220, 280), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((30, 10, 190, 60), 12, fill=DG); d.rounded_rectangle((14, 50, 206, 270), 40, fill=fill, outline=DG, width=12)
+    if label: d.text((110, 165), label, font=A(56), fill=lc, anchor='mm')
+    return L
+
+
+def tilt_pour(img, L, at, lt, t0, t1, stream_col, ang=110, to=None):
+    """nesne sağdan gelir, eğilip döker, gider. at=(x,y) dökme ucu hedefi; to=akışın bittiği nokta"""
+    if lt < t0 - .25 or lt > t1 + .3: return
+    if lt < t0: u = ease((lt - t0 + .25) / .25); a = 0; off = (1 - u) * 600
+    elif lt < t1: a = ang * back(min(1, (lt - t0) / .25)); off = 0
+    else: u = ease((lt - t1) / .3); a = ang * (1 - u); off = u * 700
+    R = L.rotate(a, expand=True, resample=Image.BICUBIC); img.alpha_composite(R, (int(at[0] + 40 + off), int(at[1] - R.height + 60)))
+    if t0 + .2 < lt < t1 and to:
+        d = ImageDraw.Draw(img); d.line([at, to], fill=DG, width=30); d.line([at, to], fill=stream_col, width=16)
