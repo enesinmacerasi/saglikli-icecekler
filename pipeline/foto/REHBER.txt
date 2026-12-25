@@ -43,6 +43,7 @@ tarif/cilek.json kopyalanır (kod değişmez). Alanlar:
                bol     : ikiye bölünür (elma, limon, avokado)        -> butun + yarim
                dogra   : tahtada doğranır (salatalık, havuç)         -> butun + dilim
                Dilim ya da yarım fotoğrafı yoksa yagmur / butun seçilir. Üç malzemede en az iki farklı olay olsun.
+  Miktarlar ekranda ve seste günlük dille söylenir (bir avuç, yarım, bir çay bardağı); gram yalnız hesapta ve besin değerinde kullanılır.
   deger        n, on ("+" ya da "%"), son (birim), ad, alt (kısa anlam), bar (günlük oran 0-1; vitamin ve mineralde, yoksa null)
   sivi         su, süt, kefir, hindistan cevizi suyu...
   ozet         3 ya da 4 satır.
