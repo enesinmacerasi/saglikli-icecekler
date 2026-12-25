@@ -67,3 +67,5 @@ DEĞİŞMEYEN KURALLAR
 8. ENES'TEN ÖRNEK FOTOĞRAF İSTENMEZ (16:17). Claude fotoğrafı REHBER.txt'deki izinli kaynaklardan kendi bulur, lisansı yazar.
 9. Akış sese uyar (REEL_SC). Süre 35-45 sn.
 10. Enes videoyu görüp onaylamadan yayın yok.
+- (2026-12-25) Reels 6 (yeşil) ve 7 (çilek) seslendirildi ve sese göre üretildi. Sınır cümleleri noktayla bölündü ("...destek olur. Ama ayıltmaz.", "Spordan sonra birebir. Yanına protein de ekle.").
+  Yeşil ses 52,8 sn çıktı, 1.15 atempo ile 45,9 sn'ye indirildi (kredi harcanmadan). Enes onayı bekleniyor; yeşil için ayrıca fotoğraf izni.

@@ -74,9 +74,9 @@
    "n": 6,
    "icecek": "yeşil içecek (ıspanak, kivi, elma, salatalık)",
    "zaman": "önce",
-   "durum": "görüntü ve konsept onaylı; seslendirme, Enes'e gösterme ve Buffer bekliyor. FOTOĞRAF LİSANSI netleşmeden yayınlanmaz",
+   "durum": "Enes onayı + fotoğraf izni bekliyor",
    "kanca": "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.",
-   "dosya": null,
+   "dosya": "satis/reel-6-yesil-icecek.mp4",
    "betik": "pipeline/foto/icecek.py + tarif/yesil.json",
    "seslendirme": "pipeline/seslendirme/yesil.json",
    "slot": null,
@@ -90,20 +90,31 @@
     "PMC6267416 kivi değerleri ve C vitamini beyanları",
     "AB 1169/2011 Ek XIII referans değerleri"
    ],
-   "ses": null,
-   "caption": "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.\nBir avuç ıspanak at, üstüne bir kivi doğra. Yarım yeşil elma, biraz salatalık koy, azıcık su ekle, çek. Üstüne nane.\nBir bardakta yaklaşık 145 mcg K vitamini, 64 mg C vitamini, elmadan 11 g karbonhidrat var.\nAl sana sabah detoksu: su, vitamin ve lif bir arada.\nAlkolden sonra içersen su kaybına destek olur ama ayıltmaz, akşamdan kalmayı geçirmez. Spordan sonra yanına protein ekle. Spordan önce birebir, iki saat önce iç.\nKan sulandırıcı kullanıyorsan ıspanak miktarını doktoruna sor.\nKaydet, markette lazım olur. Ispanak sevmeyen arkadaşına gönder.\n#saglikliicecekler #yesilsmoothie #antrenman #sporcubeslenmesi #ispanak",
+   "ses": {
+    "kredi": 293,
+    "atempo": 1.15,
+    "sure_sn": 46.7,
+    "not_": "ses 52,8 sn idi, 1.15 hızlandırıldı"
+   },
+   "caption": "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.\nBir avuç ıspanak at, üstüne bir kivi doğra. Yarım yeşil elma, biraz salatalık koy, azıcık su ekle, çek. Üstüne nane.\nBir bardakta yaklaşık 145 mcg K vitamini, 64 mg C vitamini, elmadan 11 g karbonhidrat var.\nAl sana sabah detoksu: su, vitamin ve lif bir arada.\nAlkolden sonra içersen su kaybına destek olur. Ama ayıltmaz, akşamdan kalmayı geçirmez. Spordan sonra yanına protein ekle. Spordan önce birebir, iki saat önce iç.\nKan sulandırıcı kullanıyorsan ıspanak miktarını doktoruna sor.\nKaydet, markette lazım olur. Sen sabahları ne içiyorsun? Ispanak sevmeyen arkadaşına gönder.\n#saglikliicecekler #yesilsmoothie #antrenman #sporcubeslenmesi #ispanak",
    "buffer_id": null,
    "geri_bildirim": "25 Ara: konsept olarak belirlendi"
   },
   {
    "n": 7,
    "icecek": "çilekli içecek (çilek, ahududu, muz)",
-   "durum": "ÖRNEK: Enes'ten fotoğraf istemeden yapıldı. Seslendirme, Enes onayı ve Buffer bekliyor.",
+   "durum": "Enes onayı bekliyor",
    "betik": "pipeline/foto/icecek.py + tarif/cilek.json",
    "seslendirme": "pipeline/seslendirme/cilek.json",
    "foto": "Fruits-360, Mihai Oltean, CC BY-SA 4.0 (değiştirildi)",
    "puf": "bir kase çilek + bir avuç ahududu + yarım muz + bir çay bardağı su",
-   "caption": "Bu bardağa hiç şeker atmadık ama tatlı oldu.\nBir kase çilek at, üstüne biraz ahududu, yarım da muz. Bir çay bardağı su ekle, çek.\nBir bardakta yaklaşık 59 mg C vitamini, ahudududan 3 g lif, muzdan 14 g karbonhidrat var. Tatlısı meyvenin kendi şekerinden geliyor.\nAl sana öğlen detoksu: su, vitamin ve lif bir arada. Alkolden sonra su kaybına destek olur ama ayıltmaz. Spordan sonra birebir, yanına protein de ekle.\nKaydet, markette lazım olur.\nMeyve fotoğrafları: Fruits-360, Mihai Oltean, CC BY-SA 4.0, düzenlendi. Bu video da CC BY-SA 4.0 ile paylaşılır.\n#saglikliicecekler #cileklismoothie #smoothietarifi #sporcubeslenmesi"
+   "caption": "Bu bardağa hiç şeker atmadık ama tatlı oldu.\nBir kase çilek at, üstüne biraz ahududu, yarım da muz. Bir çay bardağı su ekle, çek.\nBir bardakta yaklaşık 59 mg C vitamini, ahudududan 3 g lif, muzdan 14 g karbonhidrat var. Tatlısı meyvenin kendi şekerinden geliyor.\nAl sana öğlen detoksu: su, vitamin ve lif bir arada. Alkolden sonra su kaybına destek olur. Ama ayıltmaz. Spordan sonra birebir. Yanına protein de ekle.\nKaydet, markette lazım olur. Sen meyveli içeceğe şeker atıyor musun? Çilek seven arkadaşına gönder.\nMeyve fotoğrafları: Fruits-360, Mihai Oltean, CC BY-SA 4.0, düzenlendi. Bu video da CC BY-SA 4.0 ile paylaşılır.\n#saglikliicecekler #cileklismoothie #smoothietarifi #sporcubeslenmesi #ahududu",
+   "dosya": "satis/reel-7-cilek.mp4",
+   "ses": {
+    "kredi": 236,
+    "atempo": null,
+    "sure_sn": 45.0
+   }
   }
  ]
 }
