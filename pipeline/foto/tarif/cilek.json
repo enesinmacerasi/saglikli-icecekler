@@ -1,0 +1,362 @@
+{
+ "ad": "cilek",
+ "kanca": [
+  "ŞEKER ATMADIK",
+  "TATLI OLDU"
+ ],
+ "vurgu": [
+  255,
+  150,
+  160
+ ],
+ "duvar": [
+  134,
+  126,
+  130
+ ],
+ "masa_renk": [
+  92,
+  66,
+  52
+ ],
+ "renk": [
+  214,
+  72,
+  88
+ ],
+ "cekirdek": {
+  "renk": [
+   238,
+   190,
+   120
+  ],
+  "adet": 260
+ },
+ "pipet": [
+  232,
+  214,
+  190
+ ],
+ "masa": [
+  {
+   "kes": "muz1",
+   "x": 235,
+   "y": 1500,
+   "gen": 330,
+   "rz": 0.95,
+   "z": -90
+  },
+  {
+   "kes": "cilek1",
+   "x": 170,
+   "y": 1690,
+   "gen": 300,
+   "rz": -0.15,
+   "z": 40
+  },
+  {
+   "kes": "ahududu1",
+   "x": 905,
+   "y": 1560,
+   "gen": 230,
+   "rz": 0.2,
+   "z": -40
+  },
+  {
+   "kes": "cilek4",
+   "x": 900,
+   "y": 1735,
+   "gen": 310,
+   "rz": 0.3,
+   "z": 110
+  },
+  {
+   "kes": "ahududu3",
+   "x": 390,
+   "y": 1800,
+   "gen": 210,
+   "rz": -0.2,
+   "z": 150
+  },
+  {
+   "kes": "cilek2",
+   "x": 655,
+   "y": 1835,
+   "gen": 270,
+   "rz": 0.25,
+   "z": 190
+  },
+  {
+   "kes": "ahududu2",
+   "x": 70,
+   "y": 1850,
+   "gen": 200,
+   "rz": 0.3,
+   "z": 170
+  }
+ ],
+ "sus": [
+  {
+   "kes": "cilek1",
+   "x": 395,
+   "y": 985,
+   "gen": 215,
+   "rz": -0.35
+  }
+ ],
+ "malzemeler": [
+  {
+   "olay": "yagmur",
+   "yazi": [
+    "ÖNCE BİR KASE",
+    "ÇİLEK AT"
+   ],
+   "butun": "cilek1",
+   "cesit": [
+    "cilek1",
+    "cilek3",
+    "cilek2",
+    "cilek4"
+   ],
+   "isik": [
+    232,
+    92,
+    96
+   ],
+   "kontrast": 1.4,
+   "dusen": [
+    [
+     "cilek1",
+     52,
+     112
+    ],
+    [
+     "cilek3",
+     50,
+     106
+    ],
+    [
+     "cilek2",
+     50,
+     112
+    ],
+    [
+     "cilek4",
+     50,
+     104
+    ],
+    [
+     "cilek1",
+     48,
+     100
+    ]
+   ],
+   "deger": {
+    "n": 59,
+    "on": "+",
+    "son": " mg",
+    "ad": "C VİTAMİNİ",
+    "alt": "GÜNLÜĞÜN %73'Ü · BAĞIŞIKLIĞA DESTEK",
+    "bar": 0.73
+   }
+  },
+  {
+   "olay": "yagmur",
+   "yazi": [
+    "ÜSTÜNE BİRAZ",
+    "AHUDUDU"
+   ],
+   "butun": "ahududu1",
+   "cesit": [
+    "ahududu1",
+    "ahududu3",
+    "ahududu2"
+   ],
+   "isik": [
+    190,
+    96,
+    170
+   ],
+   "kontrast": 1.35,
+   "dusen": [
+    [
+     "ahududu1",
+     38,
+     80
+    ],
+    [
+     "ahududu3",
+     38,
+     82
+    ],
+    [
+     "ahududu2",
+     38,
+     80
+    ],
+    [
+     "ahududu1",
+     36,
+     76
+    ],
+    [
+     "ahududu3",
+     38,
+     80
+    ]
+   ],
+   "deger": {
+    "n": 3,
+    "on": "+",
+    "son": " g",
+    "ad": "LİF",
+    "alt": "50 GRAM AHUDUDUDAN",
+    "bar": null
+   }
+  },
+  {
+   "olay": "butun",
+   "yazi": [
+    "YARIM DA",
+    "MUZ KOY"
+   ],
+   "butun": "muz1",
+   "rz": 0.5,
+   "isik": [
+    250,
+    214,
+    120
+   ],
+   "kontrast": 1.2,
+   "dusen": [
+    [
+     "muz_dilim",
+     42,
+     92
+    ],
+    [
+     "muz_dilim",
+     42,
+     90
+    ],
+    [
+     "muz_dilim",
+     40,
+     88
+    ],
+    [
+     "muz_dilim",
+     42,
+     92
+    ]
+   ],
+   "deger": {
+    "n": 14,
+    "on": "+",
+    "son": " g",
+    "ad": "KARBONHİDRAT",
+    "alt": "TATLISI BURADAN",
+    "bar": null
+   }
+  }
+ ],
+ "sivi": {
+  "yazi": [
+   "BİR ÇAY BARDAĞI",
+   "SU EKLE"
+  ]
+ },
+ "ozet": [
+  [
+   "59 mg",
+   "C VİTAMİNİ"
+  ],
+  [
+   "3 g",
+   "AHUDUDU LİFİ"
+  ],
+  [
+   "14 g",
+   "MUZ KARBONHİDRATI"
+  ]
+ ],
+ "kapanis": [
+  {
+   "yazi": [
+    "DETOKS MU?",
+    "O İŞ KARACİĞERDE",
+    "BU BARDAK SU VE VİTAMİN VERİR"
+   ]
+  },
+  {
+   "yazi": [
+    "ALKOLDEN SONRA",
+    "SU KAYBINA DESTEK",
+    "AYILTMAZ, BEKLEMEK GEREKİR"
+   ],
+   "uyari": true
+  },
+  {
+   "yazi": [
+    "SPORDAN SONRA",
+    "SIVI + KARBONHİDRAT",
+    "YANINA PROTEİN EKLE"
+   ]
+  }
+ ],
+ "son": "MARKETTE LAZIM OLUR",
+ "sc": [
+  [
+   0,
+   2.4
+  ],
+  [
+   2.4,
+   3.7
+  ],
+  [
+   3.7,
+   7.5
+  ],
+  [
+   7.5,
+   11.3
+  ],
+  [
+   11.3,
+   15.1
+  ],
+  [
+   15.1,
+   17.0
+  ],
+  [
+   17.0,
+   19.1
+  ],
+  [
+   19.1,
+   20.3
+  ],
+  [
+   20.3,
+   23.7
+  ],
+  [
+   23.7,
+   26.7
+  ],
+  [
+   26.7,
+   29.7
+  ],
+  [
+   29.7,
+   32.5
+  ],
+  [
+   32.5,
+   34.9
+  ]
+ ]
+}

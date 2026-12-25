@@ -47,28 +47,22 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Reels 5 (balonlu sporcu içeceği) seslendirilmez ve yayınlanmaz.
 
 
-## 2026-12-25 (15:56) — SAYFANIN REELS KONSEPTİ (Enes: "Bunu konsept olarak belirle")
+## 2026-12-25 — SAYFANIN REELS KONSEPTİ (Enes: "Bunu konsept olarak belirle"; aynı gün 16:17'de genişletildi)
 Bundan sonra bütün Reels'ler bu konseptle yapılır. Eski neon defter ve balon tarzı kullanılmaz.
-Örnek ve kod: pipeline/foto/ (yesil.py, ses.py, uret.py). Fotoğraf varlıkları depoda YOK, Enes'in verdiği devir paketindedir (varlik klasörü).
+Kod: pipeline/foto/icecek.py (motor), tarif/<ad>.json (içecek), ses.py, muzik.py, uret.py. Adım adım: pipeline/foto/REHBER.txt.
 
 DEĞİŞMEYEN KURALLAR
 1. Gerçek fotoğraf: malzemeler gerçek fotoğraftan kesilir. Çizim, mesaj balonu, sohbet ekranı, yapay zeka görseli yok.
+   (Tek istisna: bardağa düşen küçük muz dilimi ile bardak ve içeceğin kendisi yeni tariflerde kodla üretilir.)
 2. Hikâye yapılıştır: bitmiş içecek -> bardak boşalır, "baştan yapalım" -> malzemeler sırayla -> su/süt -> çek -> süsle -> bitmiş hâl.
 3. Dil: "önce bir avuç ... at", "üstüne bir ... doğra", "yarım da ... koy", "azıcık da ... ekle". Ekran yazıları kalır.
-4. Her malzemenin başına bir şey gelir: dilimlenir, bölünür, doğranır, yıkanır. Her birinin ayrı ışığı/rengi olur. Sonra gerçekten bardağa düşer ve orada birikir.
+4. Her malzemenin başına bir şey gelir. Her birinin ayrı ışığı olur. Sonra bardağa düşer ve orada birikir.
 5. Malzeme düşünce DEĞERİ fırlar: büyük sayı + besin adı + kısa anlam; vitaminse günlük ihtiyaç çubuğu.
-   Sayılar USDA değerinden, konan miktara göre hesaplanır. Günlük oran AB/TGK beslenme referans değerine göre (C 80 mg, K 75 mcg).
-   Uydurma puan yazılmaz ("bağışıklık puanı 9" gibi). "Bağışıklığa destek" yalnızca C vitamini gibi izinli beyanı olan besinde kullanılır; "bağışıklığı güçlendirir, hastalıktan korur" denmez.
-6. Sonda: bardağın toplam değerleri, ne zaman içileceği, neye YETMEDİĞİ (sınır), "Kaydet, markette lazım olur".
-7. Süre 27-35 sn. Akış sese uyar (REEL_SC). Efektler sesler/ klasöründeki gerçek kayıtlardır.
-
-ÜRETİM (sesli)
-  cd pipeline/seslendirme && ELEVENLABS_API_KEY=... python3 tek.py yesil      (tek sefer; anahtar dosyaya, commit'e, mesaja yazılmaz)
-  cd ../foto && python3 uret.py ../seslendirme/yesil_sc.json /tmp/yesil.mp4   (6-9 dk, arka planda; yarıda kalırsa aynı komut devam eder)
-  cd ../seslendirme && python3 tek.py yesil --mix /tmp/yesil.mp4 /tmp/yesil_ses.wav ../../satis/reel-6-yesil-icecek.mp4
-  Önce kareleri kontrol et: cd ../foto && REEL_SC=../seslendirme/yesil_sc.json python3 yesil.py k /tmp/k.png 1 3 5 8 11 14 17 20 25
-
-YENİ İÇECEK
-  yesil.py bu içeceğe özeldir. Yeni içecekte: Enes'ten malzemelerin TAM göründüğü, büyük boy, kullanım izni olan fotoğraflar istenir;
-  arac/sam.py ile malzemeler kesilir, arac/up.py ile 4 kat netleştirilir; yesil.py kopyalanıp O (kesimler), olay() (malzemeye ne olduğu),
-  ekle() (bardağa düşen parçalar), DEG (değerler), AW (yazılar), OZ (özet) ve gerekiyorsa bardak ölçüleri (SOL, SAG) değiştirilir.
+   DEĞER EKRANDA UZUN KALIR: malzeme sahnesi en az 3,7 sn (Enes, 16:17).
+   Sayılar USDA değerinden, konan miktara göre. Günlük oran AB/TGK referansına göre. Uydurma puan yok.
+6. SONDA ÜÇ SORU CEVAPLANIR (Enes, 16:17): detoks mu, alkolden sonra ne işe yarar, spordan sonra ne işe yarar.
+   Cevap dürüst olur: detoksu karaciğer yapar; alkolden sonra su kaybına destektir ama ayıltmaz; spordan sonra sıvı + karbonhidrat, protein gerekir.
+7. Müzik: hareketli ama wellness (Enes, 16:17). muzik.py'nin kendi bestesi. Eski "Latin Lovers" kullanılmaz.
+8. ENES'TEN ÖRNEK FOTOĞRAF İSTENMEZ (16:17). Claude fotoğrafı REHBER.txt'deki izinli kaynaklardan kendi bulur, lisansı yazar.
+9. Akış sese uyar (REEL_SC). Süre 35-45 sn.
+10. Enes videoyu görüp onaylamadan yayın yok.

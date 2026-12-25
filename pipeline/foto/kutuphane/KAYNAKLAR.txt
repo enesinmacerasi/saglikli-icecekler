@@ -1,0 +1,8 @@
+KESİM KÜTÜPHANESİ - KAYNAK VE LİSANS (her yeni kesim buraya bir satır eklenir)
+cilek1, cilek2, cilek3, cilek4, ahududu1, ahududu2, ahududu3, muz1
+  Kaynak: Fruits-360 original-size, Mihai Oltean, https://github.com/fruits-360/fruits-360-original-size
+  Lisans: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Fon silindi, büyütüldü, renk düzeltildi.
+  Şart: ticari kullanım serbest; açıklamada kaynak yazılır ve ortaya çıkan video da aynı lisansla paylaşılır.
+  Bu şart istenmiyorsa aynı meyve CC0 ya da Pexels fotoğrafıyla değiştirilir (REHBER.txt, bölüm 2).
+muz_dilim
+  Çizim (arac/muz_dilim.py). Yalnız bardağa düşen küçük parça için; büyük sahnede kullanılmaz.

@@ -1,0 +1,73 @@
+YENİ İÇECEK REHBERİ (Enes'ten fotoğraf istemeden)
+
+1) İÇECEĞİ SEÇ
+3 ya da 4 malzeme. Mevsiminde ve markette bulunan. Aynı renkte iki video arka arkaya gelmesin.
+Ispanak ve lahana gibi yeşillerde açıklamaya "kan sulandırıcı kullanıyorsan doktoruna sor" eklenir. Greyfurt varsa "ilaç kullanıyorsan doktoruna sor" eklenir.
+
+2) FOTOĞRAFI BUL (sırayla dene)
+a) kutuphane/ klasöründe var mı?
+b) Commons, yalnız CC0 / kamu malı. Bulut tarayıcısında aç:
+   https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrlimit=9&gsrsearch=strawberry+white+background+haslicense:unrestricted+filemime:jpeg&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1920&iiextmetadatafilter=LicenseShortName
+   İndirme adresi thumb.wikimedia.org. 25 Aralık 2026'da kapalıydı: Enes'in izin vermesi gerekir (madde d). upload.wikimedia.org açık ama 429 (çok istek) verdi.
+   Bulunan CC0 / kamu malı adaylar: "Strawberry on white background.jpg", "Lemon-Whole-Split.jpg", "Whole-Lemon.jpg", "Banana on white background.jpg",
+   "Blueberries-In-Pack.jpg", "Rote Bete eine Haelfte.jpg", "Beets-Bundle.jpg", "Vegetable-Carrot-Bundle-wStalks.jpg".
+c) Fruits-360 (GitHub, izinsiz çalışır): 150'ye yakın meyve ve sebze dizisi, beyaz fon, her açıdan. Yalnız BÜTÜN meyve var, kesilmiş hâli yok.
+   python3 arac/arsiv.py liste
+   python3 arac/arsiv.py goster "Orange 3" /tmp/o.png      -> bak, en net ve en parlak açıyı seç
+   python3 arac/arsiv.py al "Orange 3" r0_0.jpg /tmp/portakal.jpg
+   Lisans CC BY-SA 4.0: açıklamada "Meyve fotoğrafları: Fruits-360, Mihai Oltean, CC BY-SA 4.0, düzenlendi. Bu video da CC BY-SA 4.0 ile paylaşılır." yazılır.
+d) Pexels (en güzel ve kesilmiş meyveler burada): Enes claude.ai'de web tarayıcısından Settings > Capabilities bölümünde şu adresleri izinli yaparsa kullanılır:
+   www.pexels.com, images.pexels.com, thumb.wikimedia.org. İzin yoksa başka yoldan indirmeye çalışma, ekran görüntüsüyle de alma.
+Seçme ölçüsü: malzeme tam görünecek, kesilmemiş, net, en az 600 piksel (Fruits-360'ta en az 200), marka ve insan yok.
+Yapay zeka görseli kullanılmaz. Lisansı belli olmayan fotoğraf (Google, Pinterest) kullanılmaz.
+Her kesim için kutuphane/KAYNAKLAR.txt'ye kaynak, bağlantı ve lisans yazılır.
+
+3) KES
+Beyaz fon:   python3 arac/kesim.py /tmp/portakal.jpg kutuphane/portakal.png 1.1      (son sayı parlaklık; sonrasına açı da yazılabilir)
+Karışık fon: python3 arac/sam.py foto.jpg kutuphane/nar_yarim.png x0,y0,x1,y1 [x,y]   (malzemeyi saran kutu, istenirse içinden bir nokta)
+Sonra kesimi koyu fonda aç ve bak: beyaz kenar, kopuk parça, düz kesilmiş alt var mı?
+Aynı anda video üretimi çalışıyorsa sam.py'yi çalıştırma, bellek yetmez.
+
+4) TARİFİ YAZ
+tarif/cilek.json kopyalanır (kod değişmez). Alanlar:
+  kanca        2 satır. Merak uyandırır, yalan söylemez.
+  renk         içeceğin rengi [kırmızı, yeşil, mavi]. duvar, masa_renk, vurgu (yazı rengi), pipet de böyle.
+  cekirdek     içecekteki benekler (çilek, kivi, chia). Yoksa sil.
+  masa         bardağın çevresindeki meyveler: kes, x, y, gen (genişlik), rz (dönüş), z (büyük = öne yakın). Bardağın önü (x 330-760, y 900-1650) boş kalsın.
+  sus          bardağın üstündeki süs.
+  malzemeler   her biri: olay, yazi, butun, isik (sahne rengi), dusen [kesim, çarpma yarıçapı, genişlik], deger.
+  olay         yaprak  : yapraklar yıkanır (ıspanak, nane)          -> butun
+               yagmur  : küçük meyveler yağar (çilek, yaban mersini) -> butun, istenirse cesit [..]
+               butun   : tek parça düşer ve döner (muz, zencefil)    -> butun
+               dilim   : dilim dilim açılır (kivi, portakal)         -> butun + dilim
+               bol     : ikiye bölünür (elma, limon, avokado)        -> butun + yarim
+               dogra   : tahtada doğranır (salatalık, havuç)         -> butun + dilim
+               Dilim ya da yarım fotoğrafı yoksa yagmur / butun seçilir. Üç malzemede en az iki farklı olay olsun.
+  deger        n, on ("+" ya da "%"), son (birim), ad, alt (kısa anlam), bar (günlük oran 0-1; vitamin ve mineralde, yoksa null)
+  sivi         su, süt, kefir, hindistan cevizi suyu...
+  ozet         3 ya da 4 satır.
+  kapanis      detoks / alkolden sonra / spordan sonra (aşağıda). İstenirse 4. olarak "spordan önce".
+  sc           sahne süreleri. Sayısı = 7 + malzeme + kapanis.
+
+5) DEĞER VE SAĞLIK CÜMLELERİ
+Değer = USDA 100 gram değeri x konan gram / 100. Günlük referans (AB): C 80 mg, K 75 mcg, A 800 mcg, folat 200 mcg, potasyum 2000 mg, magnezyum 375 mg, demir 14 mg.
+Her sayı kaynağından yeniden bakılır, akıldan yazılmaz.
+Detoks: "detoks etkisi var, toksin atar, karaciğeri temizler, yağ yakar" YAZILMAZ. Doğrusu: o işi karaciğer ve böbrek yapar, içecek su ve vitamin verir.
+Alkolden sonra: su kaybına destek olur. "Ayıltır, akşamdan kalmayı geçirir" YAZILMAZ. "Ayıltmaz, beklemek gerekir" yazısı hep kalır.
+Spordan sonra: sıvı ve karbonhidrat verir. Protein kaynağı (süt, yoğurt, kefir, whey) yoksa "yanına protein ekle" kalır; varsa gram olarak yazılır.
+"Bağışıklığa destek" yalnız C, D, A, B6, B12, folat, çinko, demir, bakır, selenyum için ve anlamlı miktarda (günlüğün en az %15'i) kullanılır.
+
+6) SESLENDİRME METNİ
+pipeline/seslendirme/cilek.json kopyalanır. Cümle sayısı = sahne sayısı, min sayısı bir eksik.
+Malzeme sahnelerinde min 3,7 kalır: Enes değerlerin ekranda uzun durmasını istedi.
+
+7) ÜRET
+Önce kareler:  TARIF=tarif/<ad>.json python3 icecek.py k /tmp/k.png 1 3 5 7 9 11 13 15 18 21 24 27 30    -> bak, düzelt
+Sonra ses:     cd ../seslendirme && ELEVENLABS_API_KEY=... python3 tek.py <ad>
+Video:         cd ../foto && python3 uret.py tarif/<ad>.json ../seslendirme/<ad>_sc.json /tmp/<ad>.mp4      (6-12 dk, arka planda; yarıda kalırsa aynı komut sürdürür)
+Karıştır:      cd ../seslendirme && python3 tek.py <ad> --mix /tmp/<ad>.mp4 /tmp/<ad>_ses.wav ../../satis/reel-<n>-<ad>.mp4
+Bitince videodan kare al ve bak. Ses en fazla -1,5 dB olmalı.
+
+8) MÜZİK
+muzik.py kendi bestemiz: kalimba, gitar, hafif davul, 112 vuruş. Telif yok. ses.py ilk çalışmada üretir.
+Değişik olsun istenirse: python3 muzik.py ../../sesler/muzik_b.wav 3 116   (3 yarım ton tiz, 116 vuruş), tarife "muzik": "muzik_b.wav" yazılır.

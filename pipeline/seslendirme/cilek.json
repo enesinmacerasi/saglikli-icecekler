@@ -1,0 +1,32 @@
+{
+ "sahneler": [
+  "Bu bardağa hiç şeker atmadık ama tatlı oldu.",
+  "Gel, baştan yapalım.",
+  "Önce bir kase çilek at. Elli dokuz miligram C vitamini, bağışıklığına destek.",
+  "Üstüne biraz ahududu. Elli gramında üç gram lif var.",
+  "Yarım da muz koy. On dört gram karbonhidrat, tatlısı buradan geliyor.",
+  "Bir çay bardağı da su ekle.",
+  "Şimdi hepsini güzelce çek.",
+  "Üstüne bir çilek, bitti.",
+  "C vitamini, lif, karbonhidrat. Hepsi tek bardakta.",
+  "Detoks mu? O işi zaten karaciğerin yapıyor. Bu bardak sana su ve vitamin veriyor.",
+  "Alkolden sonra içersen su kaybına destek olur ama ayıltmaz.",
+  "Spordan sonra içersen sıvı ve karbonhidrat verir, yanına protein ekle.",
+  "Kaydet, markette lazım olur."
+ ],
+ "min": [
+  2.0,
+  1.2,
+  3.7,
+  3.7,
+  3.7,
+  1.8,
+  1.9,
+  1.1,
+  3.0,
+  2.8,
+  2.8,
+  2.7
+ ],
+ "cta_min": 2.6
+}

@@ -19,6 +19,7 @@ curl -sL -m 60 -A "Mozilla/5.0" -o muzik_yilbasi.mp3 "https://assets.mixkit.co/m
 get 1311 plop.mp3          # Water splash (malzeme düşme)
 get 3000 fokur.mp3         # Liquid bubble (kısık ateşte fokurdama)
 curl -sL -m 60 -A "Mozilla/5.0" -o muzik_kis.mp3 "https://assets.mixkit.co/music/503/503.mp3"   # Christmas Jazz (Mixkit Stock Music Free License)
-python3 /home/claude/carousel/make_shake.py "$D"
+if [ -f /home/claude/carousel/make_shake.py ]; then python3 /home/claude/carousel/make_shake.py "$D"; else ffmpeg -y -loglevel error -stream_loop 8 -i _calkalama_kaynak.mp3 -t 6 -ar 48000 calkalama.wav; fi
+python3 "$D"/../pipeline/foto/muzik.py "$D"/muzik_wellness.wav   # kendi bestemiz: Reels fon müziği
 python3 "$D"/sayfa_uret.py "$D"/sayfa.wav   # geçiş sesi (sentez)
 echo "sesler hazır"

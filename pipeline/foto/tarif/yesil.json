@@ -1,0 +1,364 @@
+{
+ "ad": "yesil",
+ "taban": "yesil_foto",
+ "kanca": [
+  "ISPANAK VAR",
+  "TADI GELMİYOR"
+ ],
+ "vurgu": [
+  186,
+  236,
+  104
+ ],
+ "malzemeler": [
+  {
+   "olay": "yaprak",
+   "yazi": [
+    "ÖNCE BİR AVUÇ",
+    "ISPANAK AT"
+   ],
+   "butun": "yap1",
+   "demet": [
+    [
+     "yap5",
+     -240,
+     -190,
+     433,
+     0.4
+    ],
+    [
+     "yap4",
+     130,
+     330,
+     720,
+     -0.35
+    ],
+    [
+     "yap2",
+     -190,
+     150,
+     470,
+     -0.5
+    ],
+    [
+     "yap1",
+     190,
+     -120,
+     560,
+     0.3
+    ],
+    [
+     "yap1",
+     20,
+     90,
+     680,
+     2.35
+    ]
+   ],
+   "isik": [
+    78,
+    150,
+    70
+   ],
+   "kontrast": 1.5,
+   "dusen": [
+    [
+     "yap1",
+     40,
+     153
+    ],
+    [
+     "yap2",
+     42,
+     150
+    ],
+    [
+     "yap4",
+     44,
+     205
+    ],
+    [
+     "yap1",
+     42,
+     166
+    ],
+    [
+     "yap5",
+     40,
+     130
+    ],
+    [
+     "yap2",
+     40,
+     142
+    ],
+    [
+     "yap1",
+     38,
+     157
+    ]
+   ],
+   "deger": {
+    "n": 145,
+    "on": "+",
+    "son": " mcg",
+    "ad": "K VİTAMİNİ",
+    "alt": "GÜNLÜĞÜN NEREDEYSE 2 KATI",
+    "bar": 1.0
+   }
+  },
+  {
+   "olay": "dilim",
+   "yazi": [
+    "ÜSTÜNE BİR",
+    "KİVİ DOĞRA"
+   ],
+   "butun": "KIWI",
+   "dilim": "DILIM",
+   "kabuk": [
+    62,
+    70,
+    28
+   ],
+   "isik": [
+    250,
+    170,
+    92
+   ],
+   "kontrast": 1.35,
+   "dusen": [
+    [
+     "DILIM",
+     50,
+     147
+    ],
+    [
+     "DILIM",
+     50,
+     143
+    ],
+    [
+     "DILIM",
+     48,
+     136
+    ],
+    [
+     "DILIM",
+     50,
+     147
+    ]
+   ],
+   "deger": {
+    "n": 64,
+    "on": "+",
+    "son": " mg",
+    "ad": "C VİTAMİNİ",
+    "alt": "GÜNLÜĞÜN %80'İ · BAĞIŞIKLIĞA DESTEK",
+    "bar": 0.8
+   }
+  },
+  {
+   "olay": "bol",
+   "yazi": [
+    "YARIM DA",
+    "ELMA KOY"
+   ],
+   "butun": "ELMA",
+   "yarim": "YARIM",
+   "isik": [
+    205,
+    245,
+    150
+   ],
+   "kontrast": 1.0,
+   "dusen": [
+    [
+     "YARIM",
+     47,
+     153
+    ],
+    [
+     "e1_ELMA",
+     44,
+     71
+    ],
+    [
+     "YARIM",
+     46,
+     147
+    ],
+    [
+     "e2_ELMA",
+     44,
+     71
+    ]
+   ],
+   "deger": {
+    "n": 11,
+    "on": "+",
+    "son": " g",
+    "ad": "KARBONHİDRAT",
+    "alt": "ANTRENMANA YAKIT",
+    "bar": null
+   }
+  },
+  {
+   "olay": "dogra",
+   "yazi": [
+    "BİRAZ",
+    "SALATALIK"
+   ],
+   "butun": "salata",
+   "dilim": "dilim1",
+   "isik": [
+    170,
+    225,
+    255
+   ],
+   "kontrast": 1.15,
+   "dusen": [
+    [
+     "dilim1",
+     42,
+     161
+    ],
+    [
+     "dilim1",
+     42,
+     153
+    ],
+    [
+     "dilim1",
+     42,
+     161
+    ],
+    [
+     "dilim1",
+     40,
+     153
+    ]
+   ],
+   "deger": {
+    "n": 95,
+    "on": "%",
+    "son": "",
+    "ad": "SU",
+    "alt": "SALATALIĞIN NEREDEYSE TAMAMI",
+    "bar": 0.95
+   }
+  }
+ ],
+ "sivi": {
+  "yazi": [
+   "AZICIK DA",
+   "SU EKLE"
+  ]
+ },
+ "ozet": [
+  [
+   "145 mcg",
+   "K VİTAMİNİ"
+  ],
+  [
+   "64 mg",
+   "C VİTAMİNİ"
+  ],
+  [
+   "11 g",
+   "KARBONHİDRAT"
+  ]
+ ],
+ "kapanis": [
+  {
+   "yazi": [
+    "DETOKS MU?",
+    "O İŞ KARACİĞERDE",
+    "BU BARDAK SU VE VİTAMİN VERİR"
+   ]
+  },
+  {
+   "yazi": [
+    "ALKOLDEN SONRA",
+    "SU KAYBINA DESTEK",
+    "AYILTMAZ, BEKLEMEK GEREKİR"
+   ],
+   "uyari": true
+  },
+  {
+   "yazi": [
+    "SPORDAN SONRA",
+    "SIVI + KARBONHİDRAT",
+    "YANINA PROTEİN EKLE"
+   ]
+  },
+  {
+   "yazi": [
+    "SPORDAN ÖNCE",
+    "2 SAAT ÖNCE İÇ"
+   ]
+  }
+ ],
+ "son": "MARKETTE LAZIM OLUR",
+ "sc": [
+  [
+   0,
+   2.4
+  ],
+  [
+   2.4,
+   3.7
+  ],
+  [
+   3.7,
+   7.5
+  ],
+  [
+   7.5,
+   11.3
+  ],
+  [
+   11.3,
+   15.1
+  ],
+  [
+   15.1,
+   18.9
+  ],
+  [
+   18.9,
+   20.8
+  ],
+  [
+   20.8,
+   22.9
+  ],
+  [
+   22.9,
+   24.1
+  ],
+  [
+   24.1,
+   27.7
+  ],
+  [
+   27.7,
+   30.7
+  ],
+  [
+   30.7,
+   33.7
+  ],
+  [
+   33.7,
+   36.5
+  ],
+  [
+   36.5,
+   38.7
+  ],
+  [
+   38.7,
+   41.1
+  ]
+ ]
+}
