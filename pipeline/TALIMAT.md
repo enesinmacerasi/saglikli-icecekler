@@ -60,8 +60,9 @@ DEĞİŞMEYEN KURALLAR
 5. Malzeme düşünce DEĞERİ fırlar: büyük sayı + besin adı + kısa anlam; vitaminse günlük ihtiyaç çubuğu.
    DEĞER EKRANDA UZUN KALIR: malzeme sahnesi en az 3,7 sn (Enes, 16:17).
    Sayılar USDA değerinden, konan miktara göre. Günlük oran AB/TGK referansına göre. Uydurma puan yok.
-6. SONDA ÜÇ SORU CEVAPLANIR (Enes, 16:17): detoks mu, alkolden sonra ne işe yarar, spordan sonra ne işe yarar.
-   Cevap dürüst olur: detoksu karaciğer yapar; alkolden sonra su kaybına destektir ama ayıltmaz; spordan sonra sıvı + karbonhidrat, protein gerekir.
+6. SONDA (Enes, 16:50): "Al sana sabah detoksu", "al sana öğlen detoksu", "spordan önce birebir", "spordan sonra birebir" tarzı cümleler.
+   İçeceğe göre biri seçilir, her videoda değişir. "Detoks mu? O iş karaciğerde" KULLANILMAZ. Alkolden sonra sahnesi kalır.
+   Detoks yalnız içeceğin adı gibi kullanılır; "toksin atar, karaciğeri temizler, ayıltır" denmez. Spordan sonra protein azsa "yanına protein ekle" kalır.
 7. Müzik: hareketli ama wellness (Enes, 16:17). muzik.py'nin kendi bestesi. Eski "Latin Lovers" kullanılmaz.
 8. ENES'TEN ÖRNEK FOTOĞRAF İSTENMEZ (16:17). Claude fotoğrafı REHBER.txt'deki izinli kaynaklardan kendi bulur, lisansı yazar.
 9. Akış sese uyar (REEL_SC). Süre 35-45 sn.

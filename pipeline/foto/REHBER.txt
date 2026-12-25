@@ -47,13 +47,15 @@ tarif/cilek.json kopyalanır (kod değişmez). Alanlar:
   deger        n, on ("+" ya da "%"), son (birim), ad, alt (kısa anlam), bar (günlük oran 0-1; vitamin ve mineralde, yoksa null)
   sivi         su, süt, kefir, hindistan cevizi suyu...
   ozet         3 ya da 4 satır.
-  kapanis      detoks / alkolden sonra / spordan sonra (aşağıda). İstenirse 4. olarak "spordan önce".
+  kapanis      al sana ... detoksu / alkolden sonra / spordan sonra (aşağıda). İstenirse 4. olarak "spordan önce".
   sc           sahne süreleri. Sayısı = 7 + malzeme + kapanis.
 
 5) DEĞER VE SAĞLIK CÜMLELERİ
 Değer = USDA 100 gram değeri x konan gram / 100. Günlük referans (AB): C 80 mg, K 75 mcg, A 800 mcg, folat 200 mcg, potasyum 2000 mg, magnezyum 375 mg, demir 14 mg.
 Her sayı kaynağından yeniden bakılır, akıldan yazılmaz.
-Detoks: "detoks etkisi var, toksin atar, karaciğeri temizler, yağ yakar" YAZILMAZ. Doğrusu: o işi karaciğer ve böbrek yapar, içecek su ve vitamin verir.
+Detoks: "Al sana sabah / öğlen / akşam detoksu" denir, altına içecekte gerçekten olan yazılır (su + vitamin + lif).
+"Toksin atar, karaciğeri temizler, yağ yakar" YAZILMAZ. "Detoks mu? O iş karaciğerde" cümlesini Enes kaldırttı, kullanılmaz.
+Spor: "spordan önce birebir" ya da "spordan sonra birebir"; hangisi içeceğe uyuyorsa.
 Alkolden sonra: su kaybına destek olur. "Ayıltır, akşamdan kalmayı geçirir" YAZILMAZ. "Ayıltmaz, beklemek gerekir" yazısı hep kalır.
 Spordan sonra: sıvı ve karbonhidrat verir. Protein kaynağı (süt, yoğurt, kefir, whey) yoksa "yanına protein ekle" kalır; varsa gram olarak yazılır.
 "Bağışıklığa destek" yalnız C, D, A, B6, B12, folat, çinko, demir, bakır, selenyum için ve anlamlı miktarda (günlüğün en az %15'i) kullanılır.
