@@ -72,3 +72,5 @@ DEĞİŞMEYEN KURALLAR
 - (2026-12-25 17:43, Enes) SONRAKİ VİDEOLARDA kapanış KISA: tek bilgi ver (ya sabah/öğlen detoksu ya alkolden sonra ya spordan önce ya spordan sonra; hangisi içeceğe en uygunsa).
   İkisini birden söyleme, diğer bilgi başka videoya kalsın. Reels 6-7 böyle kalır (deneme). Sonuca göre gerekirse geri dönülür.
 - (2026-12-25) Paylaşım: günde 2 video devam. 25 Aralık özel saatler 18:30 ve 21:30.
+
+- 26 Ara 2026 01:20 (Enes): Sonraki videolarda kanca cümlesi YOK. Video direkt tarifle açılır ("Önce bir kase çilek at, ..." gibi, malzeme + miktarla). Yayındaki/hazır Reels 6-7 böyle kalır.

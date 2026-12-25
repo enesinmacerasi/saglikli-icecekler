@@ -30,7 +30,7 @@ Aynı anda video üretimi çalışıyorsa sam.py'yi çalıştırma, bellek yetme
 
 4) TARİFİ YAZ
 tarif/cilek.json kopyalanır (kod değişmez). Alanlar:
-  kanca        2 satır. Merak uyandırır, yalan söylemez.
+  kanca        YOK (Enes 26 Ara 01:20): kanca cümlesi yazma. Video direkt tarifle açılır: "Bir kase çilek at, ..." diye başlar.
   renk         içeceğin rengi [kırmızı, yeşil, mavi]. duvar, masa_renk, vurgu (yazı rengi), pipet de böyle.
   cekirdek     içecekteki benekler (çilek, kivi, chia). Yoksa sil.
   masa         bardağın çevresindeki meyveler: kes, x, y, gen (genişlik), rz (dönüş), z (büyük = öne yakın). Bardağın önü (x 330-760, y 900-1650) boş kalsın.
