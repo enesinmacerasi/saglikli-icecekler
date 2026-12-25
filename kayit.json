@@ -47,6 +47,28 @@
    "caption": "Antrenmandan sonra ne içeceğini düşünme, kakaolu süt iç.\nBlender'a iki bardak süt, bir muz, biraz kakao ve varsa bir ölçek protein tozu koy, çek. Süt ve protein tozu kas için, muz enerjiyi geri doldurur, süt de kaybettiğin sıvıyı yerine koyar. Ama bu uzun ya da ağır antrenman için. Kısa bir yürüyüşten sonra gerek yok.\nKaydet, antrenmandan sonra iç. Sen antrenmandan sonra ilk ne içiyorsun? Kakaolu süt seven arkadaşına gönder.\n#saglikliicecekler #antrenmansonrasi #kakaolusut #sporcubeslenmesi #toparlanma",
    "buffer_id": "6b2c4882ee91708c6ed76357",
    "geri_bildirim": "Enes 24 Ara: sütteki protein yeterli değil, varsa bir ölçek protein tozu eklensin (eklendi, ses yeniden üretildi) | 24 Ara: \"uzun antrenman için. Kısa yürüyüşten sonra gerek yok.\" nokta ile vurgu (ses yeniden)"
+  },
+  {
+   "n": 5,
+   "icecek": "sporcu içeceği",
+   "zaman": "önce",
+   "durum": "görüntü hazır, seslendirme ve Buffer bekliyor",
+   "kanca": "Bir saatten uzun terliyorsan, sadece su yetmeyebilir.",
+   "dosya": "satis/reel-5-sporcu-icecegi-sessiz.mp4",
+   "betik": "pipeline/balon/balon.py sporcu_icecegi.json",
+   "seslendirme": "pipeline/seslendirme/sporcu.json",
+   "slot": null,
+   "puf": "bir bardak portakal suyu + bir bardak su + bir tutam tuz",
+   "sinir": "bir saatten kısa antrenmanda su yeter",
+   "kaynaklar": [
+    "University of Maryland Extension, Homemade Sports Drink (aynı tarif)",
+    "Coaching Association of Canada, Sensible Sports Drink (45-60 dk üstü için)",
+    "ACSM Exercise and Fluid Replacement (1 saat üstünde karbonhidrat/elektrolit)"
+   ],
+   "ses": null,
+   "caption": "Bir saatten uzun terliyorsan, sadece su yetmeyebilir.\nBir bardak portakal suyu, bir bardak su, bir tutam tuz. Karıştır, soğuk iç. Su susuzluğunu alır, portakalın şekeri enerji verir, tuz da terle giden tuzun bir kısmını geri koyar. Ama bu uzun antrenman için. Kısaysa su yeter. Şeker hastasıysan, tansiyonun varsa ya da tuzu kısıtlıyorsan doktoruna danış.\nKaydet, uzun antrenmanda lazım olur. Sen antrenmanda ne içiyorsun? Halı saha arkadaşına gönder.\n#saglikliicecekler #sporcuicecegi #antrenman #halisaha #sporcubeslenmesi",
+   "buffer_id": null,
+   "geri_bildirim": null
   }
  ]
 }

@@ -24,3 +24,17 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - (2026-12-24) Zerdeçal gibi kanıtı sadece yüksek doz takviyede olan şeyler "içersen şu olur" diye anlatılmaz.
 - (2026-12-24) Antrenman SONRASI içeceklerde protein yeterli olmalı (hedef ~20-40 g, ISSN). Süt tek başına yetmiyorsa 'varsa bir ölçek protein tozu' eklenir.
 - (2026-12-24) Uyarı/sınır cümlesinde vurgu için virgül değil nokta: 'Bu uzun antrenman için. Kısa yürüyüşten sonra gerek yok.'
+
+## 2026-12-25 — YENİ TARZ: BALON ANİMASYONU (Enes: "sayfayı artık bu tarz animasyonlarla yap, görsel seçiminde özgürsün")
+- Bundan sonra Reels'ler pipeline/balon/balon.py ile yapılır. "Neon antrenman defteri" çizimleri (reel_tarif.py, si_base.py) artık kullanılmaz.
+- Akış: sohbet ekranı -> kanca balonu ekrandan kopar -> balonlardan 3 boyutlu bardak kurulur -> malzeme balonları içine dökülür -> karışır -> neden -> sınır -> sohbete dönüş, tarif + "Kaydet".
+- Yeni içecek = yeni tarif json'u (örnek: pipeline/balon/sporcu_icecegi.json) + aynı sayıda cümleli seslendirme json'u (örnek: pipeline/seslendirme/sporcu.json). Kod değişmez.
+  Sahne sayısı = 4 + adım + neden (kanca, adımlar, karıştır, nedenler, sınır, son). "grup" = o nedenin hangi malzemeye ait olduğu (0'dan başlar). Katılar için "tur": "serp".
+- Üretim:
+  1) cd pipeline/seslendirme && ELEVENLABS_API_KEY=... python3 tek.py <ad>        (tek sefer; anahtar dosyaya yazılmaz)
+  2) cd ../balon && REEL_SC=../seslendirme/<ad>_sc.json python3 balon.py <tarif>.json /tmp/<ad>.mp4    (~2,5 dk; /tmp/<ad>_ses.wav da çıkar)
+  3) cd ../seslendirme && python3 tek.py <ad> --mix /tmp/<ad>.mp4 /tmp/<ad>_ses.wav ../../satis/reel-<n>-<ad>.mp4
+  Kontrol kareleri: python3 balon.py <tarif>.json --kare k.png 0.1 1.4 5 8 12 (REEL_SC ile). Gerekenler: gcc, ffmpeg, opencv, numpy, pillow, fonttools.
+- Diğer bütün kurallar (iki kaynak, iyi yan + sınır, günlük dille miktar, sonrası içeceklerde yeterli protein, 08:00/18:00) aynen geçerli.
+- SIRADAKİ İŞ: Reels 5 (sporcu içeceği) görüntüsü hazır, SESSİZ hâli satis/reel-5-sporcu-icecegi-sessiz.mp4. Yukarıdaki 3 adımla seslendir (ad: sporcu, tarif: sporcu_icecegi.json),
+  kayit.json'daki açıklamayla Buffer'da planla. Sessiz dosya yayınlanmaz.

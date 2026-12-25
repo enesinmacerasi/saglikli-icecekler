@@ -1,0 +1,21 @@
+{
+ "ad": "sporcu içeceği",
+ "sohbet": [["l", ["Kanka bir saattir terliyorum"]], ["l", ["Su içiyorum, yine bittim"]], ["r", ["Bir saatten uzunsa", "sadece su yetmeyebilir"]], ["l", ["Eee, ne içeyim?"]], ["r", ["Evde yap, üç malzeme"]]],
+ "kanca_balonu": 2,
+ "adimlar": [
+  {"balon": ["Bir bardak", "portakal suyu"], "renk": "t", "tur": "dok", "tane": [246, 146, 34], "miktar": 0.45},
+  {"balon": ["Bir bardak su"], "renk": "m", "tur": "dok", "tane": [150, 212, 244], "miktar": 0.45},
+  {"balon": ["Bir tutam tuz"], "renk": "b", "tur": "serp", "tane": [250, 250, 250], "miktar": 0.1}
+ ],
+ "karisim": [252, 178, 72],
+ "karistir": "karıştır  karıştır",
+ "neden": [
+  {"kelime": "SU", "balon": ["susuzluğunu alır"], "grup": 1},
+  {"kelime": "ŞEKER", "balon": ["portakaldan gelir,", "enerji verir"], "grup": 0},
+  {"kelime": "TUZ", "balon": ["terle giden tuzun", "bir kısmını geri koyar"], "grup": 2}
+ ],
+ "sinir": [["b", ["Ama bu uzun antrenman için"]], ["n", ["Kısaysa su yeter"]]],
+ "son": [["r", ["1 bardak portakal suyu", "1 bardak su", "1 tutam tuz", "Karıştır, soğuk iç"]], ["r", ["Kaydet, lazım olur"]], ["l", ["Kaydettim kanka"]]],
+ "tugla": ["su", "tuz", "terle", "iç", "enerji", "kanka", "bir bardak", "koş", "karıştır"],
+ "sc": [[0, 3.6], [3.6, 6.4], [6.4, 8.6], [8.6, 10.8], [10.8, 13.2], [13.2, 15.2], [15.2, 17.6], [17.6, 20.4], [20.4, 24.2], [24.2, 28.6]]
+}
