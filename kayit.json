@@ -52,7 +52,7 @@
    "n": 5,
    "icecek": "sporcu içeceği",
    "zaman": "önce",
-   "durum": "görüntü hazır, seslendirme ve Buffer bekliyor",
+   "durum": "İPTAL: Enes balon tarzını beğenmedi, yayınlanmaz",
    "kanca": "Bir saatten uzun terliyorsan, sadece su yetmeyebilir.",
    "dosya": "satis/reel-5-sporcu-icecegi-sessiz.mp4",
    "betik": "pipeline/balon/balon.py sporcu_icecegi.json",
@@ -68,7 +68,7 @@
    "ses": null,
    "caption": "Bir saatten uzun terliyorsan, sadece su yetmeyebilir.\nBir bardak portakal suyu, bir bardak su, bir tutam tuz. Karıştır, soğuk iç. Su susuzluğunu alır, portakalın şekeri enerji verir, tuz da terle giden tuzun bir kısmını geri koyar. Ama bu uzun antrenman için. Kısaysa su yeter. Şeker hastasıysan, tansiyonun varsa ya da tuzu kısıtlıyorsan doktoruna danış.\nKaydet, uzun antrenmanda lazım olur. Sen antrenmanda ne içiyorsun? Halı saha arkadaşına gönder.\n#saglikliicecekler #sporcuicecegi #antrenman #halisaha #sporcubeslenmesi",
    "buffer_id": null,
-   "geri_bildirim": null
+   "geri_bildirim": "25 Ara: harfli bardak ve mesaj balonuyla karıştırma beğenilmedi, gerçekçi fotoğraf tarzına geçilecek"
   }
  ]
 }

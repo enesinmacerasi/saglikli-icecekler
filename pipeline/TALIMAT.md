@@ -25,7 +25,8 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - (2026-12-24) Antrenman SONRASI içeceklerde protein yeterli olmalı (hedef ~20-40 g, ISSN). Süt tek başına yetmiyorsa 'varsa bir ölçek protein tozu' eklenir.
 - (2026-12-24) Uyarı/sınır cümlesinde vurgu için virgül değil nokta: 'Bu uzun antrenman için. Kısa yürüyüşten sonra gerek yok.'
 
-## 2026-12-25 — YENİ TARZ: BALON ANİMASYONU (Enes: "sayfayı artık bu tarz animasyonlarla yap, görsel seçiminde özgürsün")
+## (İPTAL, 25 Aralık 12:13) BALON ANİMASYONU — KULLANMA. Enes beğenmedi: harflerden bardak, mesaj balonuyla karıştırma ve sohbet ekranı konsepti olmayacak. Aşağıdaki maddeler geçersiz.
+### Eski not (Enes: "sayfayı artık bu tarz animasyonlarla yap, görsel seçiminde özgürsün")
 - Bundan sonra Reels'ler pipeline/balon/balon.py ile yapılır. "Neon antrenman defteri" çizimleri (reel_tarif.py, si_base.py) artık kullanılmaz.
 - Akış: sohbet ekranı -> kanca balonu ekrandan kopar -> balonlardan 3 boyutlu bardak kurulur -> malzeme balonları içine dökülür -> karışır -> neden -> sınır -> sohbete dönüş, tarif + "Kaydet".
 - Yeni içecek = yeni tarif json'u (örnek: pipeline/balon/sporcu_icecegi.json) + aynı sayıda cümleli seslendirme json'u (örnek: pipeline/seslendirme/sporcu.json). Kod değişmez.
@@ -38,3 +39,9 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Diğer bütün kurallar (iki kaynak, iyi yan + sınır, günlük dille miktar, sonrası içeceklerde yeterli protein, 08:00/18:00) aynen geçerli.
 - SIRADAKİ İŞ: Reels 5 (sporcu içeceği) görüntüsü hazır, SESSİZ hâli satis/reel-5-sporcu-icecegi-sessiz.mp4. Yukarıdaki 3 adımla seslendir (ad: sporcu, tarif: sporcu_icecegi.json),
   kayit.json'daki açıklamayla Buffer'da planla. Sessiz dosya yayınlanmaz.
+
+## 2026-12-25 (12:13) — GEÇERLİ YÖN: GERÇEKÇİ, FOTOĞRAF ÜZERİNDEN
+- Enes: "O WhatsApp konsepti olmasın. Ben sana birkaç fotoğraf bulayım, onların üzerinden ilerleyelim. Böyle realistik ilerleyelim."
+- Gerçek yiyecek/içecek fotoğrafı kesilip hareketlendirilir, geçişler hızlı ve sinematik olur. Sohbet balonu ve çizim yok.
+- Örnek (yeşil içecek) hazırlanıp Enes'e gösterildi, onayı bekleniyor. Onay gelmeden bu tarzda yayın planlanmaz.
+- Reels 5 (balonlu sporcu içeceği) seslendirilmez ve yayınlanmaz.
