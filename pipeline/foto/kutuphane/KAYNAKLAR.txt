@@ -6,3 +6,5 @@ cilek1, cilek2, cilek3, cilek4, ahududu1, ahududu2, ahududu3, muz1
   Bu şart istenmiyorsa aynı meyve CC0 ya da Pexels fotoğrafıyla değiştirilir (REHBER.txt, bölüm 2).
 muz_dilim
   Çizim (arac/muz_dilim.py). Yalnız bardağa düşen küçük parça için; büyük sahnede kullanılmaz.
+cilek5   https://commons.wikimedia.org/wiki/File:Strawberry_(transparent_background).png   CC0, kaynak yazmak gerekmez. En iyi çilek bu.
+cilek_ikili   https://commons.wikimedia.org/wiki/File:Two_strawberries.png   Kamu malı, kaynak yazmak gerekmez.
