@@ -1,0 +1,32 @@
+{
+ "sahneler": [
+  "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.",
+  "Gel, baştan yapalım.",
+  "Önce bir avuç ıspanak at. K vitamini, günlüğünün neredeyse iki katı.",
+  "Üstüne bir kivi doğra. Altmış dört miligram C vitamini, bağışıklığına destek.",
+  "Yarım da elma koy. On bir gram karbonhidrat, antrenmana yakıt.",
+  "Biraz da salatalık doğra. Yüzde doksan beşi zaten su.",
+  "Üstüne azıcık da su ekle.",
+  "Şimdi hepsini güzelce çek.",
+  "Naneyi de koy, bitti.",
+  "K vitamini, C vitamini, karbonhidrat. Hepsi tek bardakta.",
+  "Antrenmandan iki saat önce iç.",
+  "Ama proteini az, antrenman sonrasına yetmez.",
+  "Kaydet, markette lazım olur."
+ ],
+ "min": [
+  2.0,
+  1.2,
+  2.6,
+  2.6,
+  2.6,
+  2.5,
+  1.7,
+  1.7,
+  1.1,
+  2.4,
+  1.8,
+  2.0
+ ],
+ "cta_min": 2.6
+}

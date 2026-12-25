@@ -45,3 +45,30 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 - Gerçek yiyecek/içecek fotoğrafı kesilip hareketlendirilir, geçişler hızlı ve sinematik olur. Sohbet balonu ve çizim yok.
 - Örnek (yeşil içecek) hazırlanıp Enes'e gösterildi, onayı bekleniyor. Onay gelmeden bu tarzda yayın planlanmaz.
 - Reels 5 (balonlu sporcu içeceği) seslendirilmez ve yayınlanmaz.
+
+
+## 2026-12-25 (15:56) — SAYFANIN REELS KONSEPTİ (Enes: "Bunu konsept olarak belirle")
+Bundan sonra bütün Reels'ler bu konseptle yapılır. Eski neon defter ve balon tarzı kullanılmaz.
+Örnek ve kod: pipeline/foto/ (yesil.py, ses.py, uret.py). Fotoğraf varlıkları depoda YOK, Enes'in verdiği devir paketindedir (varlik klasörü).
+
+DEĞİŞMEYEN KURALLAR
+1. Gerçek fotoğraf: malzemeler gerçek fotoğraftan kesilir. Çizim, mesaj balonu, sohbet ekranı, yapay zeka görseli yok.
+2. Hikâye yapılıştır: bitmiş içecek -> bardak boşalır, "baştan yapalım" -> malzemeler sırayla -> su/süt -> çek -> süsle -> bitmiş hâl.
+3. Dil: "önce bir avuç ... at", "üstüne bir ... doğra", "yarım da ... koy", "azıcık da ... ekle". Ekran yazıları kalır.
+4. Her malzemenin başına bir şey gelir: dilimlenir, bölünür, doğranır, yıkanır. Her birinin ayrı ışığı/rengi olur. Sonra gerçekten bardağa düşer ve orada birikir.
+5. Malzeme düşünce DEĞERİ fırlar: büyük sayı + besin adı + kısa anlam; vitaminse günlük ihtiyaç çubuğu.
+   Sayılar USDA değerinden, konan miktara göre hesaplanır. Günlük oran AB/TGK beslenme referans değerine göre (C 80 mg, K 75 mcg).
+   Uydurma puan yazılmaz ("bağışıklık puanı 9" gibi). "Bağışıklığa destek" yalnızca C vitamini gibi izinli beyanı olan besinde kullanılır; "bağışıklığı güçlendirir, hastalıktan korur" denmez.
+6. Sonda: bardağın toplam değerleri, ne zaman içileceği, neye YETMEDİĞİ (sınır), "Kaydet, markette lazım olur".
+7. Süre 27-35 sn. Akış sese uyar (REEL_SC). Efektler sesler/ klasöründeki gerçek kayıtlardır.
+
+ÜRETİM (sesli)
+  cd pipeline/seslendirme && ELEVENLABS_API_KEY=... python3 tek.py yesil      (tek sefer; anahtar dosyaya, commit'e, mesaja yazılmaz)
+  cd ../foto && python3 uret.py ../seslendirme/yesil_sc.json /tmp/yesil.mp4   (6-9 dk, arka planda; yarıda kalırsa aynı komut devam eder)
+  cd ../seslendirme && python3 tek.py yesil --mix /tmp/yesil.mp4 /tmp/yesil_ses.wav ../../satis/reel-6-yesil-icecek.mp4
+  Önce kareleri kontrol et: cd ../foto && REEL_SC=../seslendirme/yesil_sc.json python3 yesil.py k /tmp/k.png 1 3 5 8 11 14 17 20 25
+
+YENİ İÇECEK
+  yesil.py bu içeceğe özeldir. Yeni içecekte: Enes'ten malzemelerin TAM göründüğü, büyük boy, kullanım izni olan fotoğraflar istenir;
+  arac/sam.py ile malzemeler kesilir, arac/up.py ile 4 kat netleştirilir; yesil.py kopyalanıp O (kesimler), olay() (malzemeye ne olduğu),
+  ekle() (bardağa düşen parçalar), DEG (değerler), AW (yazılar), OZ (özet) ve gerekiyorsa bardak ölçüleri (SOL, SAG) değiştirilir.

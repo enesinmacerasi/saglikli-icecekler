@@ -56,7 +56,7 @@ def make(name):
     end_audio = dur(name + ".mp3")
     sc, t = [], 0.0
     for k in range(len(parts)):
-        a = 0.0 if k == 0 else max(spoken[k] + LEAD - 0.1, t + MIN_SCENE)
+        a = 0.0 if k == 0 else max(spoken[k] + LEAD - 0.1, t + (cfg["min"][k - 1] if "min" in cfg else MIN_SCENE))   # min: sahne basina en kisa sure
         if k: sc[-1][1] = round(a, 2)
         sc.append([round(a, 2), None]); t = a
     sc[-1][1] = round(max(end_audio + LEAD + 0.6, sc[-1][0] + cfg.get("cta_min", 4.0)), 2)

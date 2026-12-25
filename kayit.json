@@ -69,6 +69,31 @@
    "caption": "Bir saatten uzun terliyorsan, sadece su yetmeyebilir.\nBir bardak portakal suyu, bir bardak su, bir tutam tuz. Karıştır, soğuk iç. Su susuzluğunu alır, portakalın şekeri enerji verir, tuz da terle giden tuzun bir kısmını geri koyar. Ama bu uzun antrenman için. Kısaysa su yeter. Şeker hastasıysan, tansiyonun varsa ya da tuzu kısıtlıyorsan doktoruna danış.\nKaydet, uzun antrenmanda lazım olur. Sen antrenmanda ne içiyorsun? Halı saha arkadaşına gönder.\n#saglikliicecekler #sporcuicecegi #antrenman #halisaha #sporcubeslenmesi",
    "buffer_id": null,
    "geri_bildirim": "25 Ara: harfli bardak ve mesaj balonuyla karıştırma beğenilmedi, gerçekçi fotoğraf tarzına geçilecek"
+  },
+  {
+   "n": 6,
+   "icecek": "yeşil içecek (ıspanak, kivi, elma, salatalık)",
+   "zaman": "önce",
+   "durum": "görüntü ve konsept onaylı; seslendirme, Enes'e gösterme ve Buffer bekliyor. FOTOĞRAF LİSANSI netleşmeden yayınlanmaz",
+   "kanca": "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.",
+   "dosya": null,
+   "betik": "pipeline/foto/yesil.py",
+   "seslendirme": "pipeline/seslendirme/yesil.json",
+   "slot": null,
+   "puf": "bir avuç ıspanak + bir kivi + yarım yeşil elma + biraz salatalık + azıcık su, üstüne nane",
+   "sinir": "proteini az, antrenman sonrasına yetmez; lifli olduğu için antrenmandan iki saat önce",
+   "degerler": "USDA: ıspanak 30 g 145 mcg K; kivi 69 g 64 mg C; elma ~83 g 11 g karbonhidrat; salatalık %95 su",
+   "kaynaklar": [
+    "American Heart Association, Big Green Monster Smoothie (aynı dörtlü)",
+    "USADA, nutrient timing (son 1-2 saatte lif)",
+    "University Hospitals / USDA ıspanak değerleri",
+    "PMC6267416 kivi değerleri ve C vitamini beyanları",
+    "AB 1169/2011 Ek XIII referans değerleri"
+   ],
+   "ses": null,
+   "caption": "Bu bardakta ıspanak var ama tadı neredeyse hiç gelmiyor.\nBir avuç ıspanak at, üstüne bir kivi doğra. Yarım yeşil elma, biraz salatalık koy, azıcık su ekle, çek. Üstüne nane.\nBir bardakta yaklaşık 145 mcg K vitamini, 64 mg C vitamini, elmadan 11 g karbonhidrat var. Lifli olduğu için antrenmandan iki saat önce iç. Proteini az, antrenman sonrasına yetmez. Kan sulandırıcı kullanıyorsan ıspanak miktarını doktoruna sor.\nKaydet, markette lazım olur. Sen içine ne katardın? Ispanak sevmeyen arkadaşına gönder.\n#saglikliicecekler #yesilsmoothie #antrenman #sporcubeslenmesi #ispanak",
+   "buffer_id": null,
+   "geri_bildirim": "25 Ara: konsept olarak belirlendi"
   }
  ]
 }
