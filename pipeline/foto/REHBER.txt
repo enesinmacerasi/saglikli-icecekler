@@ -47,7 +47,7 @@ tarif/cilek.json kopyalanır (kod değişmez). Alanlar:
   deger        n, on ("+" ya da "%"), son (birim), ad, alt (kısa anlam), bar (günlük oran 0-1; vitamin ve mineralde, yoksa null)
   sivi         su, süt, kefir, hindistan cevizi suyu...
   ozet         3 ya da 4 satır.
-  kapanis      al sana ... detoksu / alkolden sonra / spordan sonra (aşağıda). İstenirse 4. olarak "spordan önce".
+  kapanis      TEK sahne (Enes 25 Ara 17:43): al sana ... detoksu YA DA alkolden sonra YA DA spordan önce/sonra; içeceğe en uygun olan. Diğer bilgi başka videoya kalır.
   sc           sahne süreleri. Sayısı = 7 + malzeme + kapanis.
 
 5) DEĞER VE SAĞLIK CÜMLELERİ

@@ -69,3 +69,6 @@ DEĞİŞMEYEN KURALLAR
 10. Enes videoyu görüp onaylamadan yayın yok.
 - (2026-12-25) Reels 6 (yeşil) ve 7 (çilek) seslendirildi ve sese göre üretildi. Sınır cümleleri noktayla bölündü ("...destek olur. Ama ayıltmaz.", "Spordan sonra birebir. Yanına protein de ekle.").
   Yeşil ses 52,8 sn çıktı, 1.15 atempo ile 45,9 sn'ye indirildi (kredi harcanmadan). Enes onayı bekleniyor; yeşil için ayrıca fotoğraf izni.
+- (2026-12-25 17:43, Enes) SONRAKİ VİDEOLARDA kapanış KISA: tek bilgi ver (ya sabah/öğlen detoksu ya alkolden sonra ya spordan önce ya spordan sonra; hangisi içeceğe en uygunsa).
+  İkisini birden söyleme, diğer bilgi başka videoya kalsın. Reels 6-7 böyle kalır (deneme). Sonuca göre gerekirse geri dönülür.
+- (2026-12-25) Paylaşım: günde 2 video devam. 25 Aralık özel saatler 18:30 ve 21:30.
