@@ -103,7 +103,7 @@
   {
    "n": 7,
    "icecek": "çilekli içecek (çilek, ahududu, muz)",
-   "durum": "Enes onayı bekliyor",
+   "durum": "planlandı",
    "betik": "pipeline/foto/icecek.py + tarif/cilek.json",
    "seslendirme": "pipeline/seslendirme/cilek.json",
    "foto": "Fruits-360, Mihai Oltean, CC BY-SA 4.0 (değiştirildi)",
@@ -114,7 +114,9 @@
     "kredi": 236,
     "atempo": null,
     "sure_sn": 45.0
-   }
+   },
+   "slot": "2026-12-25T18:30:00+03:00",
+   "buffer_id": "6b2e814e20526577bb60b405"
   }
  ]
 }
