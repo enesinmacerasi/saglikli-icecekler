@@ -1,0 +1,57 @@
+SAĞLIKLI İÇECEKLER - DEVİR DOSYASI 2 (25 Aralık 2026, akşam)
+Önceki devir dosyasının yerine geçer.
+
+1) NE YAPILACAK
+a) Reels 6 (yeşil içecek) seslendirilecek, video sese göre yeniden üretilecek, Enes'e gösterilecek. Enes onaylayınca Buffer'da planlanacak.
+b) Bundan sonraki içecekler ENES'TEN FOTOĞRAF İSTEMEDEN yapılacak. Bütün adımlar depoda: pipeline/foto/REHBER.txt.
+   İlk örnek hazır: çilekli içecek (Reels 7, tarif/cilek.json).
+
+2) BU SÜRÜMDE DEĞİŞENLER (Enes'in istekleri)
+- Sona üç sahne geldi: "al sana sabah / öğlen detoksu", alkolden sonra, spordan sonra. Spor için "birebir" denir.
+- "Detoks mu? O iş karaciğerde" cümlesini Enes kaldırttı, hiçbir videoda kullanılmaz.
+- Değer sahneleri 1 saniye uzadı (malzeme başına en az 3,7 sn).
+- Müzik değişti: kendi bestemiz, kalimba + gitar + hafif davul, 112 vuruş. Telif yok. Enes henüz dinleyip onaylamadı.
+- Kod artık her içecekte ortak: içecek bir tarif dosyasıdır, koda dokunulmaz.
+
+3) KURULUM
+- Depo: enesinmacerasi/saglikli-icecekler (push erişimiyle ekle, klonla, güncelle).
+- bash sesler/indir.sh ile efektleri indir. Fon müziği de aynı anda üretilir.
+- Yalnız yeşil içecek için fotoğraflar: pipeline/foto/varlik.enc (şifreli, çünkü lisansları belli değil ve depo herkese açık).
+  Şifre Enes'in sohbete yapıştırdığı metinde. Depo kökünden aç:
+  openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -pass pass:SIFRE -in pipeline/foto/varlik.enc | tar -C pipeline/foto -xf -
+  Açılan varlik klasörü ve şifre depoya GÖNDERİLMEZ.
+- Gerekenler: python3 (numpy, scipy, opencv-python-headless, pillow, fonttools), ffmpeg, gcc. Yeni kesim için ayrıca: pip install ncnn onnxruntime.
+
+4) KOMUTLAR (yeşil içecek; çilek için "yesil" yerine "cilek")
+ElevenLabs anahtarı depoda YOK. Enes'in o sohbette verdiği anahtar yalnız komut satırında kullanılır; dosyaya, commit'e, mesaja yazılmaz.
+
+  cd pipeline/seslendirme
+  ELEVENLABS_API_KEY=... python3 tek.py yesil
+  cd ../foto
+  TARIF=tarif/yesil.json REEL_SC=../seslendirme/yesil_sc.json python3 icecek.py k /tmp/k.png 1 3 6 9 12 16 20 25 30 34 38
+  python3 uret.py tarif/yesil.json ../seslendirme/yesil_sc.json /tmp/yesil.mp4
+  cd ../seslendirme
+  python3 tek.py yesil --mix /tmp/yesil.mp4 /tmp/yesil_ses.wav ../../satis/reel-6-yesil-icecek.mp4
+
+uret.py 6-12 dakika sürer: arka planda çalıştır, "BITTI" yazana kadar bekle. Yarıda kalırsa aynı komut sürdürür.
+Ses bir kez üretilir, kredi harcamamak için tekrar deneme. Ses: Recep, eleven_v3, tek seferde.
+
+5) KONTROL
+- Söylenen malzeme ekranda mı? Değer yazısı, sayı söylenirken ekranda mı?
+- Ses en fazla -1,5 dB mi? Müzik sesi bastırıyor mu?
+
+6) YAYIN
+Açıklamalar kayit.json'da (n = 6 ve n = 7). Buffer kanalı: 6b2c43be01be4a856cd0791a, tür: reel. Üç sayfa toplam 10 planlı gönderi sınırını paylaşıyor.
+Reels 6: Enes onayı + üç fotoğrafın kullanım izni olmadan yayın yok.
+Reels 7: Enes onayı yeter. Fotoğraflar Fruits-360, CC BY-SA 4.0: kaynak satırı açıklamada kalmak zorunda.
+Yayından sonra kayit.json güncellenir (dosya, slot, buffer_id).
+
+7) CLAUDE FOTOĞRAFI KENDİ BULABİLİR Mİ? EVET.
+İzinsiz çalışan kaynak: GitHub'daki Fruits-360 arşivi, 150'ye yakın meyve ve sebze dizisi. Eksiği: yalnız bütün meyveler var, kesilmiş hâlleri yok; nane ve ıspanak yok.
+Daha güzeli: Enes claude.ai'de (web tarayıcısında) Settings > Capabilities bölümünden www.pexels.com, images.pexels.com ve thumb.wikimedia.org adreslerine izin verirse,
+kesilmiş portakal, nane, ıspanak gibi her şey bulunur ve kaynak yazma şartı da kalkar. İzin yeni açılan sohbette denenir.
+
+8) DEĞERLERİN KAYNAĞI (USDA, yaklaşık)
+Yeşil: ıspanak 30 g 145 mcg K (referans 75), kivi 69 g 64 mg C (referans 80, %80), yarım elma 83 g 11 g karbonhidrat, salatalık %95 su.
+Çilek: çilek 100 g 59 mg C (%73), ahududu 50 g 3 g lif, yarım muz 60 g 14 g karbonhidrat.
+Sağlık cümlelerinin sınırı REHBER.txt bölüm 5'te. "Toksin atar", "ayıltır", "akşamdan kalmayı geçirir" yazılmaz.

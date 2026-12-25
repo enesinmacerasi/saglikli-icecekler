@@ -49,7 +49,7 @@ Ana brif Konuşan Kokteyller sisteminin uyarlaması. Enes'in kalıcı kararları
 
 ## 2026-12-25 — SAYFANIN REELS KONSEPTİ (Enes: "Bunu konsept olarak belirle"; aynı gün 16:17'de genişletildi)
 Bundan sonra bütün Reels'ler bu konseptle yapılır. Eski neon defter ve balon tarzı kullanılmaz.
-Kod: pipeline/foto/icecek.py (motor), tarif/<ad>.json (içecek), ses.py, muzik.py, uret.py. Adım adım: pipeline/foto/REHBER.txt.
+Kod: pipeline/foto/icecek.py (motor), tarif/<ad>.json (içecek), ses.py, muzik.py, uret.py. Adım adım: pipeline/foto/REHBER.txt. Güncel devir: DEVIR.txt (depo kökü).
 
 DEĞİŞMEYEN KURALLAR
 1. Gerçek fotoğraf: malzemeler gerçek fotoğraftan kesilir. Çizim, mesaj balonu, sohbet ekranı, yapay zeka görseli yok.
