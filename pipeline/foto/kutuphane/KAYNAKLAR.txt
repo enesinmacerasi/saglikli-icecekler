@@ -8,3 +8,6 @@ muz_dilim
   Çizim (arac/muz_dilim.py). Yalnız bardağa düşen küçük parça için; büyük sahnede kullanılmaz.
 cilek5   https://commons.wikimedia.org/wiki/File:Strawberry_(transparent_background).png   CC0, kaynak yazmak gerekmez. En iyi çilek bu.
 cilek_ikili   https://commons.wikimedia.org/wiki/File:Two_strawberries.png   Kamu malı, kaynak yazmak gerekmez.
+portakal1, portakal2 (Orange 5), havuc1, havuc2 (Carrot 1), hurma1-4 (Dates 2), bogurtlen1-4 (Blackberry 1)   26 Ara 2026
+  Kaynak: Fruits-360 original-size, Mihai Oltean, https://github.com/fruits-360/fruits-360-original-size
+  Lisans: CC BY-SA 4.0. Fon silindi, büyütüldü, renk düzeltildi. Açıklamada kaynak satırı yazılır. bogurtlen3'ün altı düz kesik: büyük sahnede kullanma.

@@ -60,6 +60,8 @@ def make(name):
         if k: sc[-1][1] = round(a, 2)
         sc.append([round(a, 2), None]); t = a
     sc[-1][1] = round(max(end_audio + LEAD + 0.6, sc[-1][0] + cfg.get("cta_min", 4.0)), 2)
+    if cfg.get("kancasiz"):   # Enes 26 Ara: kanca yok; motorun kanca + bastan sahneleri 0 sn
+        sc = [[0.0, 0.0], [0.0, 0.0]] + sc
     json.dump(sc, open(name + "_sc.json", "w"))
     print("ses", round(end_audio, 2), "sn; video", sc[-1][1], "sn; sahneler", [s[0] for s in sc])
 

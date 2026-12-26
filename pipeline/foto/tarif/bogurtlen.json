@@ -1,0 +1,269 @@
+{
+ "ad": "bogurtlen",
+ "vurgu": [
+  215,
+  170,
+  245
+ ],
+ "duvar": [
+  128,
+  122,
+  134
+ ],
+ "masa_renk": [
+  92,
+  66,
+  52
+ ],
+ "renk": [
+  150,
+  92,
+  150
+ ],
+ "cekirdek": {
+  "renk": [
+   70,
+   30,
+   70
+  ],
+  "adet": 200
+ },
+ "pipet": [
+  232,
+  214,
+  190
+ ],
+ "masa": [
+  {
+   "kes": "muz1",
+   "x": 235,
+   "y": 1500,
+   "gen": 330,
+   "rz": 0.95,
+   "z": -90
+  },
+  {
+   "kes": "bogurtlen1",
+   "x": 170,
+   "y": 1700,
+   "gen": 230,
+   "rz": -0.15,
+   "z": 40
+  },
+  {
+   "kes": "bogurtlen2",
+   "x": 905,
+   "y": 1570,
+   "gen": 200,
+   "rz": 0.2,
+   "z": -40
+  },
+  {
+   "kes": "bogurtlen4",
+   "x": 900,
+   "y": 1760,
+   "gen": 240,
+   "rz": 0.3,
+   "z": 110
+  },
+  {
+   "kes": "bogurtlen1",
+   "x": 400,
+   "y": 1820,
+   "gen": 190,
+   "rz": -0.2,
+   "z": 150
+  },
+  {
+   "kes": "bogurtlen2",
+   "x": 660,
+   "y": 1850,
+   "gen": 210,
+   "rz": 0.25,
+   "z": 190
+  }
+ ],
+ "sus": [
+  {
+   "kes": "bogurtlen1",
+   "x": 395,
+   "y": 985,
+   "gen": 170,
+   "rz": -0.35
+  }
+ ],
+ "malzemeler": [
+  {
+   "olay": "yagmur",
+   "yazi": [
+    "ÖNCE BİR AVUÇ",
+    "BÖĞÜRTLEN AT"
+   ],
+   "butun": "bogurtlen1",
+   "cesit": [
+    "bogurtlen1",
+    "bogurtlen2",
+    "bogurtlen4"
+   ],
+   "isik": [
+    150,
+    90,
+    170
+   ],
+   "kontrast": 1.4,
+   "dusen": [
+    [
+     "bogurtlen1",
+     40,
+     84
+    ],
+    [
+     "bogurtlen2",
+     40,
+     82
+    ],
+    [
+     "bogurtlen4",
+     40,
+     84
+    ],
+    [
+     "bogurtlen1",
+     38,
+     80
+    ],
+    [
+     "bogurtlen2",
+     40,
+     82
+    ]
+   ],
+   "deger": {
+    "n": 4,
+    "on": "+",
+    "son": " g",
+    "ad": "LİF",
+    "alt": "BİR AVUÇ BÖĞÜRTLENDEN",
+    "bar": null
+   }
+  },
+  {
+   "olay": "butun",
+   "yazi": [
+    "YARIM DA",
+    "MUZ KOY"
+   ],
+   "butun": "muz1",
+   "rz": 0.5,
+   "isik": [
+    250,
+    214,
+    120
+   ],
+   "kontrast": 1.2,
+   "dusen": [
+    [
+     "muz_dilim",
+     42,
+     92
+    ],
+    [
+     "muz_dilim",
+     42,
+     90
+    ],
+    [
+     "muz_dilim",
+     40,
+     88
+    ],
+    [
+     "muz_dilim",
+     42,
+     92
+    ]
+   ],
+   "deger": {
+    "n": 14,
+    "on": "+",
+    "son": " g",
+    "ad": "KARBONHİDRAT",
+    "alt": "TATLISI BURADAN",
+    "bar": null
+   }
+  }
+ ],
+ "sivi": {
+  "yazi": [
+   "BİR BARDAK",
+   "SÜT EKLE"
+  ],
+  "sut": true
+ },
+ "ozet": [
+  [
+   "4 g",
+   "LİF"
+  ],
+  [
+   "14 g",
+   "KARBONHİDRAT"
+  ],
+  [
+   "6 g",
+   "SÜT PROTEİNİ"
+  ]
+ ],
+ "kapanis": [
+  {
+   "yazi": [
+    "SPORDAN SONRA",
+    "BİREBİR",
+    "VARSA BİR ÖLÇEK PROTEİN TOZU"
+   ]
+  }
+ ],
+ "son": "MARKETTE LAZIM OLUR",
+ "sc": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   3.7
+  ],
+  [
+   3.7,
+   7.4
+  ],
+  [
+   7.4,
+   9.2
+  ],
+  [
+   9.2,
+   11.1
+  ],
+  [
+   11.1,
+   12.2
+  ],
+  [
+   12.2,
+   15.2
+  ],
+  [
+   15.2,
+   18.0
+  ],
+  [
+   18.0,
+   20.6
+  ]
+ ]
+}

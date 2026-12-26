@@ -74,3 +74,4 @@ DEĞİŞMEYEN KURALLAR
 - (2026-12-25) Paylaşım: günde 2 video devam. 25 Aralık özel saatler 18:30 ve 21:30.
 
 - 26 Ara 2026 01:20 (Enes): Sonraki videolarda kanca cümlesi YOK. Video direkt tarifle açılır ("Önce bir kase çilek at, ..." gibi, malzeme + miktarla). Yayındaki/hazır Reels 6-7 böyle kalır.
+- 26 Ara 2026 (motor): tarifte "kanca" yoksa ilk iki sahne 0 sn olur (seslendirme json'ına "kancasiz": true). Sıvı "sut": true ise süt opak beyaz akar, çekerken içecek rengine döner. Reels 8 portakal-havuç-hurma (sabah detoksu), Reels 9 böğürtlen-muz-süt (spordan sonra + protein tozu).

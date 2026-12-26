@@ -1,0 +1,23 @@
+{
+ "kancasiz": true,
+ "sahneler": [
+  "Önce bir avuç böğürtlen at. Dört gram lif var bunda.",
+  "Yarım da muz koy. On dört gram karbonhidrat, tatlısı buradan.",
+  "Bir bardak da süt ekle.",
+  "Şimdi hepsini güzelce çek.",
+  "Üstüne bir böğürtlen, bitti.",
+  "Lif, karbonhidrat, protein. Hepsi tek bardakta.",
+  "Spordan sonra birebir. Varsa bir ölçek de protein tozu ekle.",
+  "Kaydet, markette lazım olur."
+ ],
+ "min": [
+  3.7,
+  3.7,
+  1.8,
+  1.9,
+  1.1,
+  3.0,
+  2.8
+ ],
+ "cta_min": 2.6
+}

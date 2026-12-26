@@ -2,7 +2,7 @@
 Her icecek bir tarif dosyasidir: tarif/<ad>.json. Bkz. REHBER.txt.
   TARIF=tarif/yesil.json REEL_SC=... python3 icecek.py k kare.png 1 5 9     (kontrol kareleri)
   python3 uret.py tarif/yesil.json [sc.json] cikti.mp4                      (tam video)
-Sahneler: kanca, bastan, <malzemeler>, sivi, cek, sus, ozet, <kapanis...>, kaydet"""
+Sahneler: kanca, bastan (kancasiz tarifte ikisi de 0 sn), <malzemeler>, sivi, cek, sus, ozet, <kapanis...>, kaydet"""
 import sys,os,json,pickle,subprocess
 BU=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(BU,'..','balon'))
 from motor import *
@@ -297,12 +297,12 @@ def bardak_tuval(t):
   if t>tSU+.2 and ck<1:                                             # su
     y=850-(850-430)*io((t-tSU-.35)/1.25);dal=2.6*cl((t-tSU)/.3)*(1-.6*cl((t-tSU-1.4)/.4))+9*don;m,yl=seviye(y,t,dal)
     kay=cv2.remap(ic,(np.arange(CW,dtype=np.float32)[None]+7*np.sin(np.arange(CH,dtype=np.float32)[:,None]*.022+t*6)).astype(np.float32),np.repeat((np.arange(CH,dtype=np.float32)[:,None]+3*np.sin(np.arange(CH)[:,None]*.05-t*7)).astype(np.float32),CW,1),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
-    su=cv2.addWeighted(kay,.90,np.full_like(kay,(196,206,190)),.13,0);ic=karis(ic,su,m);cz=np.exp(-((yy_c-yl[None])/1.6)**2)*96+np.exp(-((yy_c-yl[None]+7)/1.3)**2)*46+np.exp(-((yy_c-yl[None]-6)/4.)**2)*34;ic=cv2.add(ic,cv2.merge([(cz).clip(0,255).astype(np.uint8)]*3))
+    su=cv2.addWeighted(kay,.18,np.full_like(kay,(226,234,238)),.80,0) if SUT else cv2.addWeighted(kay,.90,np.full_like(kay,(196,206,190)),.13,0);ic=karis(ic,su,m);cz=np.exp(-((yy_c-yl[None])/1.6)**2)*96+np.exp(-((yy_c-yl[None]+7)/1.3)**2)*46+np.exp(-((yy_c-yl[None]-6)/4.)**2)*34;ic=cv2.add(ic,cv2.merge([(cz).clip(0,255).astype(np.uint8)]*3))
     for bx,by,bd,bs in _bub:
       yb_=852-((t-tSU)*bs*260+by*420)%430
       if yb_>y+8 and t>tSU+.5: xb=(sol(yb_)+sag(yb_))/2+bx*((sag(yb_)-sol(yb_))/2-22)+5*sin(t*7+by*9);cdraw(ic,DM,bd,bd,I3,xb,yb_,.8)
   if t>=tCK:                                                        # cek: donme bulanikligi -> gercek smoothie
-    kk=int(1+ck**.8*420)|1;bl=cv2.blur(ic,(kk,1+2*int(9*ck)));ye=ck**1.1;bl=cv2.addWeighted(bl,1-.75*ye,cv2.multiply(bl,(.35,.92,.55,1)),.75*ye,0);ic=cv2.addWeighted(ic,1-cl(ck*5),bl,cl(ck*5),0)
+    kk=int(1+ck**.8*420)|1;bl=cv2.blur(ic,(kk,1+2*int(9*ck)));ye=ck**1.1;bl=cv2.addWeighted(bl,1-.75*ye,cv2.multiply(bl,TINT),.75*ye,0);ic=cv2.addWeighted(ic,1-cl(ck*5),bl,cl(ck*5),0)
     g=io((ck-.42)/.5)
     if g>0:
       ka=int((1-io((ck-.7)/.3))*900*(t-tCK))%CW;kb_=int(1+(1-io((ck-.7)/.3))*160)|1;sm=np.roll(SMR,int(1500*(t-tCK))%CW,1);sm=np.hstack([sm[:,-100:],sm,sm[:,:100]]);sm=cv2.blur(sm,(kb_,1))[:,100:-100];_e=io((ck-.72)/.26);sm=cv2.addWeighted(sm,1-_e,SMO,_e,0);y=392+6*(1-g);m,yl=seviye(y,t,8*(1-io((ck-.75)/.25)));ic=cv2.addWeighted(ic,1-g,karis(TUV,sm,m),g,0)
@@ -317,6 +317,7 @@ def bardak_tuval(t):
       y0_=0;y1_=min(860,-230+3000*(t-tSU-.1)**2*1.0+0) ;yu=-230+(t-tSU-1.3)*2600 if t>tSU+1.3 else -999;sy=850-(850-430)*io((t-tSU-.35)/1.25);y1_=min(y1_,sy+16)
       yv=np.arange(CH)/QG+GY;xc=401+2.2*np.sin(yv*.012-t*9);hw=(25-12*np.clip((yv+230)/900,0,1)**.7+1.8*np.sin(yv*.021-t*22)+1.0*np.sin(yv*.05-t*37));hw=hw*np.sqrt(np.clip((y1_-yv)/55,0.02,1))*np.sqrt(np.clip((yv-yu)/70,0.02,1));xx_=np.arange(CW)[None]/QG+GX;uu=(xx_-xc[:,None])/hw[:,None];ma=np.clip((1-np.abs(uu))*hw[:,None]*QG*.5,0,1)*((yv>yu)&(yv<y1_))[:,None]
       par=np.clip(1-((uu+.45)/.16)**2,0,1)*235+np.clip(1-((uu-.55)/.12)**2,0,1)*190+np.clip(np.sin(yv*.035-t*30)[:,None]*np.cos(uu*2.2+yv[:,None]*.02)-.45,0,1)*np.clip(1-abs(uu),0,1)*300;koy=np.clip(np.abs(uu)-.72,0,1)*2.2;sa=np.clip(.16+koy*.75+par/255,0,1)*ma;sc_=(par+60*(1-koy)).clip(0,255)*ma
+      if SUT: sa=np.clip(.9+koy*.1,0,1)*ma;sc_=(222+.12*par-40*koy).clip(0,255)*ma
       ye_=(yv>326)[:,None];f3=out4[...,:3].astype(np.float32);f3=f3*(1-(sa*ye_)[...,None]*.9)+(sc_*ye_)[...,None]*.9;out4[...,:3]=f3.clip(0,255).astype(np.uint8);v3=cv2.merge([(sc_*~ye_*1.).astype(np.uint8)]*3);u4=cv2.add(cv2.multiply(u4,cv2.merge([((1-sa*~ye_)*255).astype(np.uint8)]*3),scale=1/255),v3);ua=np.maximum(ua,cv2.merge([(sa*~ye_*255).astype(np.uint8)]*3))
     dm_=255-cv2.merge([al]*3) if 1 else 0;gec=np.clip((345-yy_c)/14,0,1);g3=cv2.merge([(gec*255).astype(np.uint8)*np.ones((1,CW),np.uint8)]*3);u4=cv2.multiply(u4,g3,scale=1/255);ua=cv2.multiply(ua,g3,scale=1/255)
     hr3=cv2.merge([(255-(hr*.8).clip(0,200)).astype(np.uint8)]*3);u4=cv2.multiply(u4,hr3,scale=1/255);ua=cv2.multiply(ua,hr3,scale=1/255);out4[...,:3]=cv2.add(cv2.multiply(out4[...,:3],255-ua,scale=1/255),u4);out4[...,3]=np.maximum(out4[...,3],ua[...,0])
@@ -358,7 +359,10 @@ def sig(t,mx,boy,renk=(250,250,246)):
   y=yz(t,None,boy,renk)
   if y.W>mx: q=mx/y.W;y.W*=q;y.H*=q
   return y
-H1=sig(TR['kanca'][0],960,250);H2=sig(TR['kanca'][1],960,230,VU);HB=yz('BAŞTAN YAPALIM',960)
+SUT=bool(TR['sivi'].get('sut'));TINT=tuple(min(1.2,c/255*1.25) for c in bgr(TR['renk']))+(1,) if SUT else (.35,.92,.55,1)   # sut / kefir: opak beyaz akis
+KANCA=bool(TR.get('kanca'))   # Enes 26 Ara: kancasiz tarifte ilk iki sahne 0 sn, video direkt ilk malzemeyle acilir
+if KANCA: H1=sig(TR['kanca'][0],960,250);H2=sig(TR['kanca'][1],960,230,VU)
+HB=yz('BAŞTAN YAPALIM',960)
 AW=[tuple(m_['yazi']) for m_ in ML]+[tuple(TR['sivi'].get('yazi',['AZICIK DA','SU EKLE'])),('ŞİMDİ','ÇEK')];AY=[(yz(a,None,100),sig(c,980,215 if len(c)>9 else 240)) for a,c in AW]
 # --- degerler: USDA; gunluk oran = AB/TGK beslenme referans degerleri
 DEG=[dict(m_['deger']) for m_ in ML]
@@ -457,14 +461,14 @@ def kamG(t):
 ISIK=[tuple(1+.28*(v/max(1,sum(m_['isik'])/3)-1) for v in bgr(m_['isik'])) for m_ in ML]
 def render(t):
   A=s0
-  if t<A[1]:
+  if KANCA and t<A[1]:
     cam=Cam(540+10*sin(t*1.1),960,0,1.045+.09*io(t/A[1]),.035*sin(t*1.2),.012);fr=STD.copy()
     def mt(): yaz(fr,H1,540,430,t,-1,A[1]-.22);yaz(fr,H2,540,655,t,1.0,A[1]-.16)
     foto(fr,cam,t,0,None,0,mt)
   elif t<tSS+.9 and not any(SC[2+i][0]<=t<KES[i] for i in range(nI)):
     fr=STD.copy();cam=kamG(t);i=max([-1]+[j for j in range(nI) if t>=KES[j]])
     def mt():
-      if t<SC[2][0]: yaz(fr,HB,540,560,t,A[1]+.05,SC[2][0]+1,0,None)
+      if KANCA and t<SC[2][0]: yaz(fr,HB,540,560,t,A[1]+.05,SC[2][0]+1,0,None)
       for j in range(nI):
         if KES[j]<=t<KES[j]+.7: yaz(fr,AY[j][0],540,250,t,-9,KES[j]+.42);yaz(fr,AY[j][1],540,250+72+AY[j][1].H/2,t,-9,KES[j]+.42)
       yaz(fr,AY[nI][0],540,250,t,tSU+.05,tCK-.15);yaz(fr,AY[nI][1],540,250+72+AY[nI][1].H/2,t,tSU+.12,tCK-.15);yaz(fr,AY[nI+1][0],540,250,t,tCK+.05,tSS-.2);yaz(fr,AY[nI+1][1],540,250+72+AY[nI+1][1].H/2,t,tCK+.12,tSS-.2)

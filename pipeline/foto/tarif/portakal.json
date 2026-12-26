@@ -1,0 +1,275 @@
+{
+ "ad": "portakal",
+ "vurgu": [
+  255,
+  190,
+  110
+ ],
+ "duvar": [
+  146,
+  128,
+  116
+ ],
+ "masa_renk": [
+  92,
+  66,
+  52
+ ],
+ "renk": [
+  238,
+  128,
+  42
+ ],
+ "pipet": [
+  232,
+  214,
+  190
+ ],
+ "masa": [
+  {
+   "kes": "portakal2",
+   "x": 220,
+   "y": 1520,
+   "gen": 360,
+   "rz": 0.1,
+   "z": -90
+  },
+  {
+   "kes": "hurma2",
+   "x": 150,
+   "y": 1730,
+   "gen": 260,
+   "rz": -0.3,
+   "z": 60
+  },
+  {
+   "kes": "havuc1",
+   "x": 900,
+   "y": 1600,
+   "gen": 150,
+   "rz": 0.55,
+   "z": -40
+  },
+  {
+   "kes": "hurma3",
+   "x": 420,
+   "y": 1810,
+   "gen": 240,
+   "rz": 0.15,
+   "z": 160
+  },
+  {
+   "kes": "portakal1",
+   "x": 880,
+   "y": 1790,
+   "gen": 330,
+   "rz": -0.1,
+   "z": 140
+  },
+  {
+   "kes": "hurma1",
+   "x": 660,
+   "y": 1850,
+   "gen": 230,
+   "rz": -0.2,
+   "z": 190
+  }
+ ],
+ "sus": [
+  {
+   "kes": "hurma1",
+   "x": 395,
+   "y": 985,
+   "gen": 200,
+   "rz": -0.35
+  }
+ ],
+ "malzemeler": [
+  {
+   "olay": "butun",
+   "yazi": [
+    "ÖNCE BİR PORTAKAL",
+    "SOY, AT"
+   ],
+   "butun": "portakal1",
+   "rz": 0.0,
+   "isik": [
+    250,
+    150,
+    60
+   ],
+   "kontrast": 1.25,
+   "dusen": [
+    [
+     "portakal1",
+     50,
+     108
+    ],
+    [
+     "portakal2",
+     48,
+     104
+    ]
+   ],
+   "deger": {
+    "n": 70,
+    "on": "+",
+    "son": " mg",
+    "ad": "C VİTAMİNİ",
+    "alt": "GÜNLÜĞÜN %87'Sİ · BAĞIŞIKLIĞA DESTEK",
+    "bar": 0.87
+   }
+  },
+  {
+   "olay": "butun",
+   "yazi": [
+    "BİR HAVUÇ",
+    "KOY"
+   ],
+   "butun": "havuc1",
+   "rz": 0.9,
+   "isik": [
+    245,
+    140,
+    70
+   ],
+   "kontrast": 1.2,
+   "dusen": [
+    [
+     "havuc1",
+     36,
+     100
+    ],
+    [
+     "havuc2",
+     36,
+     98
+    ]
+   ],
+   "deger": {
+    "n": 509,
+    "on": "+",
+    "son": " mcg",
+    "ad": "A VİTAMİNİ",
+    "alt": "GÜNLÜĞÜN %64'Ü · GÖRMEYE DESTEK",
+    "bar": 0.64
+   }
+  },
+  {
+   "olay": "yagmur",
+   "yazi": [
+    "ÜSTÜNE İKİ",
+    "HURMA AT"
+   ],
+   "butun": "hurma1",
+   "cesit": [
+    "hurma1",
+    "hurma2",
+    "hurma3",
+    "hurma4"
+   ],
+   "isik": [
+    200,
+    120,
+    110
+   ],
+   "kontrast": 1.3,
+   "dusen": [
+    [
+     "hurma1",
+     42,
+     96
+    ],
+    [
+     "hurma3",
+     42,
+     94
+    ]
+   ],
+   "deger": {
+    "n": 11,
+    "on": "+",
+    "son": " g",
+    "ad": "KARBONHİDRAT",
+    "alt": "TATLISI BURADAN",
+    "bar": null
+   }
+  }
+ ],
+ "sivi": {
+  "yazi": [
+   "BİR ÇAY BARDAĞI",
+   "SU EKLE"
+  ]
+ },
+ "ozet": [
+  [
+   "70 mg",
+   "C VİTAMİNİ"
+  ],
+  [
+   "509 mcg",
+   "A VİTAMİNİ"
+  ],
+  [
+   "11 g",
+   "HURMA KARBONHİDRATI"
+  ]
+ ],
+ "kapanis": [
+  {
+   "yazi": [
+    "AL SANA",
+    "SABAH DETOKSU",
+    "SU + VİTAMİN + LİF"
+   ]
+  }
+ ],
+ "son": "MARKETTE LAZIM OLUR",
+ "sc": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   3.7
+  ],
+  [
+   3.7,
+   7.4
+  ],
+  [
+   7.4,
+   11.1
+  ],
+  [
+   11.1,
+   12.9
+  ],
+  [
+   12.9,
+   14.8
+  ],
+  [
+   14.8,
+   15.9
+  ],
+  [
+   15.9,
+   18.9
+  ],
+  [
+   18.9,
+   21.7
+  ],
+  [
+   21.7,
+   24.3
+  ]
+ ]
+}
