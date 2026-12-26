@@ -117,6 +117,30 @@
    },
    "slot": "2026-12-25T18:30:00+03:00",
    "buffer_id": "6b2e814e20526577bb60b405"
+  },
+  {
+   "n": 8,
+   "ad": "portakal-havuc-hurma",
+   "dosya": "satis/reel-8-portakal.mp4",
+   "slot": "2026-12-26T16:21:00+03:00 (hemen)",
+   "buffer_id": "6b2fbf6920526577bbcbfd9b",
+   "durum": "paylaşıldı",
+   "ses": {
+    "kredi": null,
+    "sure": 33.0
+   }
+  },
+  {
+   "n": 9,
+   "ad": "bogurtlen-muz-sut",
+   "dosya": "satis/reel-9-bogurtlen.mp4",
+   "slot": "2026-12-26T18:00:00+03:00",
+   "buffer_id": "6b2fbf7373b72b98a4203e2e",
+   "durum": "planlandı",
+   "ses": {
+    "kredi": null,
+    "sure": 24.6
+   }
   }
  ]
 }
