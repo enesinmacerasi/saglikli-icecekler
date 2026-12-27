@@ -141,6 +141,28 @@
     "kredi": null,
     "sure": 24.6
    }
+  },
+  {
+   "n": 10,
+   "ad": "armut-kivi-uzum",
+   "dosya": "satis/reel-10-armut.mp4",
+   "slot": "2026-12-28T08:00:00+03:00",
+   "buffer_id": "6b319fcad04507edc8aa74d6",
+   "durum": "planlandı",
+   "ses": {
+    "sure": 31.9
+   }
+  },
+  {
+   "n": 11,
+   "ad": "ahududu-hurma-sut",
+   "dosya": "satis/reel-11-ahududu.mp4",
+   "slot": "2026-12-28T18:00:00+03:00",
+   "buffer_id": "6b319fcaff2c8162da9a0cc2",
+   "durum": "planlandı",
+   "ses": {
+    "sure": 26.6
+   }
   }
  ]
 }
