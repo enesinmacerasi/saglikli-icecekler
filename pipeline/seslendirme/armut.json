@@ -1,0 +1,25 @@
+{
+ "kancasiz": true,
+ "sahneler": [
+  "Önce bir armut koy. Beş gramdan fazla lif var bunda.",
+  "Bir kivi soy, at. Günlük C vitamininin beşte dördü bunda.",
+  "Üstüne bir avuç üzüm. On dört gram karbonhidrat, tatlısı buradan.",
+  "Bir çay bardağı da su ekle.",
+  "Şimdi hepsini güzelce çek.",
+  "Üstüne bir üzüm, bitti.",
+  "Lif, C vitamini, karbonhidrat. Hepsi tek bardakta.",
+  "Al sana sabah detoksu. Su, vitamin, lif, hepsi bir arada.",
+  "Kaydet, markette lazım olur."
+ ],
+ "min": [
+  3.7,
+  3.7,
+  3.7,
+  1.8,
+  1.9,
+  1.1,
+  3.0,
+  2.8
+ ],
+ "cta_min": 2.6
+}

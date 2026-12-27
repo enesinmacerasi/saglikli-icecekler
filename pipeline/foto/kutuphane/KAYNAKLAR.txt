@@ -11,3 +11,5 @@ cilek_ikili   https://commons.wikimedia.org/wiki/File:Two_strawberries.png   Kam
 portakal1, portakal2 (Orange 5), havuc1, havuc2 (Carrot 1), hurma1-4 (Dates 2), bogurtlen1-4 (Blackberry 1)   26 Ara 2026
   Kaynak: Fruits-360 original-size, Mihai Oltean, https://github.com/fruits-360/fruits-360-original-size
   Lisans: CC BY-SA 4.0. Fon silindi, büyütüldü, renk düzeltildi. Açıklamada kaynak satırı yazılır. bogurtlen3'ün altı düz kesik: büyük sahnede kullanma.
+armut1-2 (Pear 1), kivi1-2 (Kiwi 3), uzum1-3 (Grape 1)   28 Ara 2026
+  Kaynak: Fruits-360 original-size, Mihai Oltean, CC BY-SA 4.0. Fon silindi, büyütüldü, renk düzeltildi. Açıklamada kaynak satırı yazılır.
