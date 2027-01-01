@@ -1,4 +1,4 @@
-"""Pace & Patience - Boston 1967 hikaye Reels'i.
+"""Pace & Patience - Boston 1967 hikaye Reels'i (Berke yazi stili, turuncu).
 Kullanim: python3 render.py cikti.mp4 [kareler...]  (kareler verilirse sadece o saniyelerin PNG'leri)
 Marka: siyah zemin, beyaz Anton, turuncu italik serif vurgu (#ff6a1a)."""
 import json, sys, os, subprocess
@@ -52,28 +52,58 @@ def chunks():
     return out
 
 
+import berke
+from PIL import Image as PImage
+ORANGE_B = berke.SARI
+
+# ekranda gercek yazilis (ses fonetik okuyor)
+YAZ = {"Katrin": "Kathrine", "Svitzır.": "Switzer.", "Cok": "Jock", "Sempıl": "Semple", "Sempıl'e": "Semple'a"}
+def merge(ws, i, j, txt):
+    return ws[:i] + [(txt, ws[i][1], ws[j][2])] + ws[j + 1:]
+_W = [(YAZ.get(w, w), a, b) for w, a, b in WORDS]
+_W = merge(_W, 105, 108, "261"); _W = merge(_W, 37, 40, "261")
+_W[[k for k, w in enumerate(_W) if w[0] == "Dört"][0]] = ("4",) + _W[[k for k, w in enumerate(_W) if w[0] == "Dört"][0]][1:]
+WORDS = [w if w[0] != "yirmi" else ("20",) + w[1:] for w in _W]
+
+# anahtar anlar (Berke vurgu, turuncu): (satirlar, satir baslangiclari, bitis, y)
+T = {w: None for w in []}
+def wt(word, n=1):
+    c = 0
+    for w in WORDS:
+        if w[0].strip(".,") == word:
+            c += 1
+            if c == n: return w[1]
+    raise KeyError(word)
+VURGU = [
+    (["yarıştan", "atmaya", "çalıştılar"], [wt("yarıştan"), wt("atmaya"), wt("çalıştılar")], SC[0][1], 900),
+    (["sadece", "erkeklere", "açık"], [wt("sadece", 2), wt("erkeklere"), wt("açık")], SC[2][1], 900),
+    (["K. V.", "SWITZER"], [wt("baş"), wt("harflerini")], SC[3][0] + 2.9, 900),
+    (["261"], [wt("261")], wt("yarışa"), 900),
+    (["4 saat", "20 dakika"], [wt("4"), wt("20")], wt("bitiş"), 900),
+    (["1972"], [wt("Beş")], wt("kadınlara"), 900),
+    (["261"], [wt("261", 2)], wt("bugün"), 900),
+]
+
+def chunks():
+    """2-4 kelimelik Berke ifade parcalari, cumle sonunda bolunur."""
+    res, buf = [], []
+    for w in WORDS:
+        buf.append(w)
+        if w[0][-1] in ".!?" or (len(buf) >= 2 and w[0][-1] == ",") or len(buf) >= 3:
+            res.append(buf); buf = []
+    if buf: res.append(buf)
+    out = []
+    for i, b in enumerate(res):
+        t0 = b[0][1]; t1 = res[i + 1][0][1] if i + 1 < len(res) else b[-1][2] + 0.6
+        ws = [x[0].rstrip(".,") for x in b]
+        k = (len(ws) + 1) // 2
+        out.append((" ".join(ws[:k]) + "|" + " ".join(ws[k:]), t0, t1))
+    return out
+
 CH = chunks()
-FCAP = font(ANTON, 74)
-
-
-def caption_img(text):
-    text = text.replace("i", "İ").replace("ı", "I").upper()
-    d = ImageDraw.Draw(Image.new("L", (1, 1)))
-    lines, cur = [], ""
-    for w in text.split():
-        t = (cur + " " + w).strip()
-        if d.textlength(t, font=FCAP) > 900 and cur: lines.append(cur); cur = w
-        else: cur = t
-    lines.append(cur)
-    lh = 92; im = Image.new("RGBA", (W, lh * len(lines) + 30), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
-    for i, l in enumerate(lines):
-        x = (W - dr.textlength(l, font=FCAP)) / 2
-        dr.text((x, 10 + i * lh), l, font=FCAP, fill=WHITE, stroke_width=6, stroke_fill=(0, 0, 0))
-    return np.array(im)
-
-
-CAPS = [(caption_img(t), a, b) for t, a, b in CH]
-
+CAP_Y = 1420
+CAPS = [(np.array(berke.ifade(t, CAP_Y, px=60)), a, b) for t, a, b in CH]
+LABEL = np.array(berke.ifade("Boston|1967", 300, px=46))
 
 # ---------- gorseller ----------
 def load(name):
@@ -93,6 +123,11 @@ th, tw = TRIP.shape[:2]
 P1 = TRIP[:, : int(tw * 0.333)]
 P2 = TRIP[:, int(tw * 0.335): int(tw * 0.667)]
 P3 = TRIP[:, int(tw * 0.669):]
+SEMPLE = load("pp_semple1974.jpg")
+BURF = load("pp_burfoot1968.jpg")
+FIN = load("pp_finish1966.jpg")
+SW11 = load("pp_switzer2011.jpg")
+LOGO = cv2.resize(cv2.imread("/mnt/user-data/uploads/496cdd36-image.png"), (W, W), interpolation=cv2.INTER_AREA)
 
 
 def kenburns(img, t, d, box0, box1):
@@ -125,35 +160,22 @@ def vignette(fr):
     return (fr.astype(np.float32) * VIG).astype(np.uint8)
 
 
-# ---------- tipografik kartlar ----------
-def card(lines, accent_idx=None):
-    im = Image.new("RGB", (W, H), BLACK); d = ImageDraw.Draw(im)
-    fs = [font(SERIF_I, s) if k == "serif" else font(ANTON, s) for _, s, k in lines]
-    bbs = [d.textbbox((0, 0), t, font=f) for (t, _, _), f in zip(lines, fs)]
-    gap = 34; tot = sum(b[3] - b[1] for b in bbs) + gap * (len(lines) - 1); y = (H - tot) / 2 - 80
-    for (txt, size, kind), f, bb in zip(lines, fs, bbs):
-        col = ORANGE if kind in ("serif", "orange") else WHITE
-        x = (W - (bb[2] - bb[0])) / 2 - bb[0]
-        d.text((x, y - bb[1]), txt, font=f, fill=col); y += bb[3] - bb[1] + gap
-    return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+END_EXTRA = 1.6   # ses bittikten sonra logo
 
+def endcard():
+    fr = np.full((H, W, 3), 11, np.uint8); y = (H - W) // 2; fr[y:y + W] = LOGO; return fr
+C_END = endcard()
 
-C_FORM = card([("KAYIT FORMU", 60, "white"), ("K. V. SWITZER", 150, "white"), ("kadın mı, erkek mi?", 70, "serif")])
-C_TIME = card([("BİTİŞ", 70, "white"), ("4:20", 330, "orange"), ("SAAT : DAKİKA", 50, "white")])
-C_1972 = card([("BOSTON MARATONU", 70, "white"), ("1972", 300, "white"), ("kadınlara resmen açılıyor", 66, "serif")])
-C_261 = card([("261", 520, "orange")])
-C_END = card([("PACE", 190, "white"), ("&", 150, "serif"), ("PATIENCE", 160, "white")])
-END_EXTRA = 1.6   # ses bittikten sonra logo karti
-
-
-def label(fr, text):
-    """Yer/tarih etiketi: ince turuncu cizgi + kucuk Anton."""
-    im = Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(im); f = font(ANTON, 54)
-    x = 80; y = 230
-    d.rectangle([x, y + 70, x + 90, y + 76], fill=ORANGE)
-    d.text((x, y), text, font=f, fill=WHITE)
-    return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
-
+BOT = None
+def bottom_dark(fr):
+    """altyazi bolgesini hafif koyulastir (okunurluk)."""
+    global BOT
+    if BOT is None:
+        yy = np.arange(H, dtype=np.float32)[:, None, None]
+        BOT = np.clip(1 - 0.5 * np.clip((yy - 1150) / 500, 0, 1), 0.5, 1)
+        mid = np.exp(-((yy - 900) / 260) ** 2) * 0.25
+        BOT = (BOT * (1 - mid)).astype(np.float32)
+    return (fr.astype(np.float32) * BOT).astype(np.uint8)
 
 # ---------- sahneler ----------
 def S(i): return SC[i]
@@ -162,32 +184,36 @@ def S(i): return SC[i]
 def scene(i, t):
     a, b = S(i); d = b - a; lt = t - a
     if i == 0:  fr = kenburns(P2, lt, d, (0.50, 0.42, 0.95), (0.48, 0.40, 0.62))   # kanca: yakalama ani
-    elif i == 1: fr = kenburns(P3, lt, d, (0.62, 0.35, 0.55), (0.62, 0.30, 0.42))  # Katrin
-    elif i == 2: fr = kenburns(P1, lt, d, (0.55, 0.45, 1.0), (0.60, 0.45, 0.85))   # erkek kosucular
-    elif i == 3: fr = C_FORM.copy()
+    elif i == 1: fr = kenburns(P3, lt, d, (0.62, 0.35, 0.55), (0.62, 0.30, 0.42))  # Kathrine
+    elif i == 2: fr = kenburns(BURF, lt, d, (0.35, 0.45, 0.85), (0.27, 0.42, 0.62))    # Boston, erkek kosucular
+    elif i == 3: fr = kenburns(P1, lt, d, (0.20, 0.50, 0.42), (0.20, 0.45, 0.32))  # kayit: numara
     elif i == 4: fr = kenburns(P3, lt, d, (0.62, 0.38, 0.45), (0.62, 0.36, 0.30))  # 261
-    elif i == 5: fr = kenburns(P1, lt, d, (0.35, 0.40, 0.60), (0.33, 0.33, 0.42))  # Semple
+    elif i == 5: fr = kenburns(SEMPLE, lt, d, (0.40, 0.50, 0.85), (0.30, 0.45, 0.62))  # Jock Semple
     elif i == 6: fr = kenburns(P2, lt, d, (0.45, 0.40, 0.55), (0.42, 0.36, 0.40))  # numarayi sokme
     elif i == 7: fr = kenburns(P3, lt, d, (0.40, 0.40, 0.70), (0.30, 0.42, 0.55))  # Tom omuz
-    elif i == 8: fr = C_TIME.copy()
+    elif i == 8: fr = kenburns(FIN, lt, d, (0.42, 0.70, 0.40), (0.40, 0.72, 0.28))   # bitis cizgisi
     elif i == 9: fr = kenburns(TRIP, lt, d, (0.50, 0.50, 0.50), (0.50, 0.50, 0.62))  # gazeteler
-    elif i == 10: fr = C_1972.copy()
-    elif t < b: fr = C_261.copy()
-    else: fr = C_END.copy()
-    if i not in (3, 8, 10, 11):
-        fr = vignette(fr)
-    if i == 0 and lt < d: fr = label(fr, "BOSTON · 1967")
+    elif i == 10: fr = kenburns(FIN, lt, d, (0.40, 0.45, 0.55), (0.60, 0.40, 0.55))    # Boston Maratonu
+    elif t < b: fr = kenburns(SW11, lt, d, (0.45, 0.42, 1.0), (0.40, 0.35, 0.78))      # bugun
+    else: return C_END.copy()
+    return bottom_dark(vignette(fr))
+
+
+def paste(fr, L, y0=0):
+    al = L[..., 3:4].astype(np.float32) / 255; h = L.shape[0]
+    roi = fr[y0:y0 + h].astype(np.float32)
+    fr[y0:y0 + h] = (roi * (1 - al) + L[..., :3][..., ::-1] * al).astype(np.uint8)
     return fr
 
 
 def overlay(fr, t):
+    v = [m for m in VURGU if m[1][0] <= t < m[2]]
+    if v:
+        lines, starts, end, y = v[0]
+        return paste(fr, np.array(berke.vurgu(lines, y, t, starts, px=150 if len(lines[0]) <= 4 else None)))
     for img, a, b in CAPS:
         if a <= t < b:
-            h = img.shape[0]; y0 = 1380
-            al = img[..., 3:4].astype(np.float32) / 255
-            roi = fr[y0:y0 + h].astype(np.float32)
-            fr[y0:y0 + h] = (roi * (1 - al) + img[..., :3][..., ::-1] * al).astype(np.uint8)
-            break
+            return paste(fr, img)
     return fr
 
 
@@ -199,6 +225,7 @@ def frame(t):
     a = SC[i][0]
     if i > 0 and t - a < 0.2: fr = (fr.astype(np.float32) * (0.35 + 0.65 * (t - a) / 0.2)).astype(np.uint8)
     if t < SC[-1][1]: fr = overlay(fr, t)
+    if i == 0 and t < SC[0][1]: fr = paste(fr, LABEL)
     if t >= SC[-1][1] and t - SC[-1][1] < 0.2: fr = (fr.astype(np.float32) * (0.35 + 0.65 * (t - SC[-1][1]) / 0.2)).astype(np.uint8)
     return fr
 
