@@ -160,11 +160,19 @@ def vignette(fr):
     return (fr.astype(np.float32) * VIG).astype(np.uint8)
 
 
-END_EXTRA = 1.6   # ses bittikten sonra logo
+END_EXTRA = 2.2   # ses bittikten sonra logo
 
 def endcard():
-    fr = np.full((H, W, 3), 11, np.uint8); y = (H - W) // 2; fr[y:y + W] = LOGO; return fr
-C_END = endcard()
+    """Reels guvenli alanina gore: logo ust-orta (UI'dan uzak), altinda Berke ifade CTA."""
+    g = LOGO.max(axis=2); ys, xs = np.where(g > 40)
+    crop = LOGO[max(ys.min() - 20, 0): ys.max() + 20, max(xs.min() - 20, 0): xs.max() + 20]
+    lw = 720; lh = int(crop.shape[0] * lw / crop.shape[1])
+    crop = cv2.resize(crop, (lw, lh), interpolation=cv2.INTER_AREA)
+    fr = np.full((H, W, 3), 11, np.uint8)
+    y0 = 860 - lh // 2; x0 = (W - lw) // 2
+    fr[y0:y0 + lh, x0:x0 + lw] = np.maximum(fr[y0:y0 + lh, x0:x0 + lw], crop)
+    fr = paste(fr, np.array(berke.ifade("Kaydet ve|takip etmeyi unutma", y0 + lh + 150, px=58)))
+    return fr
 
 BOT = None
 def bottom_dark(fr):
@@ -204,6 +212,9 @@ def paste(fr, L, y0=0):
     roi = fr[y0:y0 + h].astype(np.float32)
     fr[y0:y0 + h] = (roi * (1 - al) + L[..., :3][..., ::-1] * al).astype(np.uint8)
     return fr
+
+
+C_END = endcard()
 
 
 def overlay(fr, t):
