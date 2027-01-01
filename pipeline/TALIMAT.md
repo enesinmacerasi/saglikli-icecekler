@@ -76,3 +76,9 @@ DEĞİŞMEYEN KURALLAR
 - 26 Ara 2026 01:20 (Enes): Sonraki videolarda kanca cümlesi YOK. Video direkt tarifle açılır ("Önce bir kase çilek at, ..." gibi, malzeme + miktarla). Yayındaki/hazır Reels 6-7 böyle kalır.
 - 26 Ara 2026 (motor): tarifte "kanca" yoksa ilk iki sahne 0 sn olur (seslendirme json'ına "kancasiz": true). Sıvı "sut": true ise süt opak beyaz akar, çekerken içecek rengine döner. Reels 8 portakal-havuç-hurma (sabah detoksu), Reels 9 böğürtlen-muz-süt (spordan sonra + protein tozu).
 - 26 Ara 2026: Kancasız videoda 0,5. sn kare hareket bulanık; kapak (Buffer thumbnailOffset) 500 OLMAZ. Kapak = son "KAYDET" sahnesindeki net bardak karesi (video süresi - ~1,5 sn).
+
+## 1 Oca 2027: SAYFA KOŞU SAYFASINA DÖNÜYOR (Enes)
+- İçecek konsepti tutmadı (ort. izlenme 4-7 sn, ~110-130 görüntüleme). Kancalı ilk iki video en iyisiydi.
+- Yeni konu: koşu ağırlıklı, arada genel spor. Enes video ÇEKMEZ.
+- İçerik türleri: (1) kısa koşu/spor hikâyeleri 30-45 sn, arşiv fotoğrafı + Recep sesi + kanca; (2) kaydedilecek rehber carousel'leri; (3) Efsane mi gerçek mi. Her bilgi 2 güvenilir kaynak.
+- Hesap @sagliklicecekler yeniden adlandırılacak (yeni hesap açılmayacak). Yapay zekâ görseli yok.
