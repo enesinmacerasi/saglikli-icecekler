@@ -1,0 +1,30 @@
+{
+ "sahneler": [
+  "Bir maratonda, bir kadını sadece koştuğu için yarıştan atmaya çalıştılar.",
+  "Adı Katrin Svitzır. Yirmi yaşında bir üniversite öğrencisi.",
+  "O yıllarda Boston Maratonu sadece erkeklere açık.",
+  "Katrin kayıt formuna sadece baş harflerini yazıyor. Kimse kadın olduğunu anlamıyor.",
+  "Göğsünde iki yüz altmış bir numara, yarışa başlıyor.",
+  "Birkaç kilometre sonra yarış müdürü Cok Sempıl onu fark ediyor.",
+  "Arkasından koşup numarasını sökmeye çalışıyor. Yarışımdan çık diye bağırıyor.",
+  "Yanında koşan erkek arkadaşı Tom, Sempıl'e omuz atıp onu yoldan çıkarıyor.",
+  "Katrin durmuyor. Dört saat yirmi dakika sonra bitiş çizgisini geçiyor.",
+  "Ertesi gün bu fotoğraflar dünyanın dört bir yanında gazetelerde.",
+  "Beş yıl sonra Boston Maratonu kadınlara resmen açılıyor.",
+  "O gün sökülmek istenen iki yüz altmış bir numarayı, bugün birçok kadın koşucu kolunda taşıyor."
+ ],
+ "min": [
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5,
+  2.5
+ ],
+ "cta_min": 3.0
+}
