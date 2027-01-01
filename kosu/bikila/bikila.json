@@ -1,0 +1,28 @@
+{
+ "sahneler": [
+  "Bu adam birkaç hafta önce ameliyat masasındaydı. Şimdi olimpiyat maratonunda en önde koşuyor.",
+  "Adı Abebe Bikila. Etiyopyalı bir asker.",
+  "Dünya onu dört yıl önce Roma'da tanıdı. Çünkü maratona çıplak ayakla çıktı.",
+  "Yeni aldığı ayakkabı ayağını su toplatınca, ayakkabıyı bıraktı.",
+  "Kırk iki kilometreyi Roma sokaklarında yalın ayak koştu.",
+  "Bitişe beş yüz metre kala bir dikilitaş vardı. İtalyan askerleri o taşı yıllar önce Etiyopya'dan söküp getirmişti.",
+  "Bikila tam orada hızlandı. Ve dünya rekoruyla kazandı.",
+  "Dört yıl sonra, Tokyo. Yarışa haftalar kala apandisiti alındı.",
+  "Yine de en yakın rakibine dört dakikadan fazla fark attı.",
+  "Bitirince yere yığılmadı. Çimlere uzanıp jimnastik yaptı.",
+  "Ayakkabısız da kazandı, ayakkabıyla da. Demek ki mesele ayakkabı değilmiş."
+ ],
+ "min": [
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5,
+  1.5
+ ],
+ "cta_min": 3.5
+}
