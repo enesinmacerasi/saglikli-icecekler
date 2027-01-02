@@ -27,10 +27,10 @@ S={k:ld(k) for k in('whoosh_kisa','whoosh_orta','whoosh_bas_kisa','whoosh_ters',
 def koy(ad,T,g):
     a=S[ad]; m=np.convolve(np.abs(a).mean(1),np.ones(960)/960,'same'); p=int(m.argmax()); a=a/np.abs(a).max()*g; s=int(T*SR)-p; i=max(0,-s); n=min(len(a)-i,N-s-i)
     if n>0: fx[s+i:s+i+n]+=a[i:i+n]
-buyuk={4,13,19,26,39,47,52,64,72,79,98}; son=-9; sira=0
+buyuk={19,55,72}; sira=0      # sadece yer/donem degisince (Roma, Etiyopya, Tokyo)
 for s in r.SHOTS[1:]:
-    if s['k'] in buyuk: koy(('whoosh_kisa','whoosh_orta','whoosh_bas_kisa')[sira%3],s['t'],(.17,.17,.095)[sira%3]); sira+=1; son=s['t']
-    elif s['t']-son>1.0: koy('swoosh_hizli',s['t'],.055); son=s['t']
+    if s['k'] in buyuk: koy(('whoosh_kisa','whoosh_orta')[sira%2],s['t'],.15); sira+=1; print('whoosh',round(s['t'],2))
+    elif s['k']==13: koy('swoosh_hizli',s['t'],.055); print('hafif',round(s['t'],2))
 koy('whoosh_ters',r.VOICE_END,.17)
 for v in r.VUR:                              # yazi vurusu: yumusak dip
     for T in v[1][:1]:
